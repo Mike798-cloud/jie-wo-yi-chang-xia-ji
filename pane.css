@@ -1,0 +1,106 @@
+/* 木窗、用指肚擦出来的三块椭圆和粉笔画 */
+#app .sill21, #pop .sill21,.eraser21,.memo21{font:16px/1.75 KaiTi,STKaiti,serif;color:#382c23;background:repeating-linear-gradient(#fff2 0 2px,#dbba800d 2px 4px),#fcf4df;padding:12px clamp(10px,2.6%,22px);margin:12px auto 18px;border-block:3px double #bca277;max-width:655px;scroll-margin:54px}
+.sill21 p,.eraser21 p{margin:5px 0 11px;text-wrap:pretty}
+#app .sill21 p,#pop .sill21 p,#app .eraser21 p{color:#382c23}
+.head21{color:#75442b;letter-spacing:.08em;border-bottom:1px dashed #be9e73;font:600 16px/2 serif}
+#app .sill21 button:not(.glass21 button),#pop .sill21 button:not(.glass21 button),.memo21 button,#app .eraser21 button{color:#164777;min-height:44px;font-size:16px}
+.glass21{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#6d725b url(art/dusk.webp) center 52%/cover;border:6px ridge #8a5936;box-shadow:0 4px 0 #573822,0 6px 0 #ccaa76,0 9px 10px #54331833;margin:13px 0 20px;height:clamp(158px,24vw,225px)}
+.glass21.evening21{background-image:url(art/street.webp)}
+.glass21::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(117deg,#cedacc50 10%,transparent 11% 13%,#f6d5ac48 14% 20%,transparent 21%),linear-gradient(to bottom,#1218245c,#31454040 65%,#222a39ad)}
+#app .glass21 button,.glass21>i{position:relative;min-width:0;display:grid;place-content:center;gap:6px;justify-items:center;color:#fffce4;border:0;border-inline:2px solid #633f29;background:radial-gradient(ellipse,#253d4b80 41%,#c5e0dc8c 53%,#dbf3ee21 75%);box-shadow:inset 2px 0 #d6b38e,inset 0 0 13px #1118;margin:0;text-decoration:none;overflow:hidden;padding:0;font:17px/1.5 serif;text-shadow:1px 1px 3px #111}
+.glass21 svg{width:clamp(54px,9vw,92px);height:auto;filter:drop-shadow(0 1px 2px #1c263b)}
+.glass21 span{background:#192d38c4;line-height:1.5;padding:0 8px}
+#app .glass21 button:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px #ffeeb2,inset 0 0 32px #fff7c544;outline-offset:-4px}
+.glass21>*::after{content:"";position:absolute;inset:9% 13% 22%;border:2px solid transparent;border-radius:49%;pointer-events:none}
+.glass21 .hit21::after{border-color:#ffe8ae;background:#fff5bc33}
+@media(prefers-reduced-motion:no-preference){
+ .glass21 .hit21::after{animation:paneRing21 .66s ease-out both}
+ .glass21 .hit21 svg{animation:paneBell21 .4s ease-out}
+ @keyframes paneRing21{from{opacity:1;transform:scale(.17)}to{opacity:0;transform:scale(1.3)}}
+ @keyframes paneBell21{20%{transform:translateY(-4px) rotate(-7deg)}55%{transform:translateY(2px) rotate(3deg)}}
+}
+.token21,.score21,.say21,.ask21{display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.token21{color:#932e1c;display:inline-flex;font-size:17px;vertical-align:middle}
+.token21 span{display:inline-flex}
+.token21 svg{width:32px;height:32px}
+.score21 b{display:inline-block;line-height:32px;color:#802c19;width:31px;text-align:center;border-bottom:2px solid #a97e4a}
+.ask21 span{color:#a33c22}
+.memo21 small,.eraser21 small{display:block}
+.rap21,.hand21,.aside21,.wire21,.railnote21{border-block:1px dotted #a98858;padding:6px 2px;margin:10px 0;font:16px/1.75 serif}
+body.photo .hand21,body.photo .aside21{color:#f1dfc2}
+#app .rap21 button,#app .hand21 button,#app .cart21 button,#app .late21 button{min-height:44px}
+#app .late21 button{color:#ffe39b;letter-spacing:1px}
+.faint21{margin-top:.7em;color:#fbdec7}
+.faint21 .token21{color:#fce6b9}
+.wires21{display:flex;align-items:center;gap:11px;font:15px/1.65 serif;border-bottom:1px dotted #7186a5;padding:6px 0 12px}
+.wires21 b{writing-mode:vertical-rl;font:14px/1.3 serif;background:#1e4471;letter-spacing:.12em;padding:4px;color:#fff7d2}
+.chalk21{background:#384840;color:#fcf3de;border:4px ridge #ac7347;display:flex;gap:12px;align-items:center;padding:6px 10px;font:17px/1.6 KaiTi,serif;margin:8px 0 14px}
+.chalk21 b{color:#fcd09c;white-space:nowrap}
+.film21{border-block:3px dotted #a7a190;line-height:2;color:#f5d481;padding:4px;font:15px/2 monospace}
+.online21{padding:5px 3px;border-bottom:1px dashed #ac856b;color:#26458b;font:15px/1.65 monospace}
+.online21 b{color:#8a2156}
+.pond21{color:#33424e;border-left:5px double #a6432b;padding-left:10px;font:16px/2 serif}
+.cart21{margin:12px auto;color:#30261e;background:#fffbee;border:1px solid #b9a381;padding:12px 15px;font-size:16px}
+#app .cart21 button{color:#1d4075}
+@media(max-width:470px){.token21 svg{width:26px}.sill21 .say21 button{padding-inline:3px}.wires21{font-size:15px}.chalk21{font-size:15px}.glass21{height:154px}}
+
+#app .copies21{margin:10px auto 15px;color:#46342d;background:repeating-linear-gradient(0deg,#ab7b2b08 0 1px,transparent 1px 5px),#fff6d9;border-block:1px dashed #a98a56;border-left:4px solid #937041;box-shadow:1px 2px 1px #4a331827;font:16px/1.7 serif;text-align:left}
+#app .copies21 summary{padding:9px;cursor:pointer;color:#674127;min-height:44px;font-size:16px}
+#app .copies21 summary::marker{color:#84352a}
+#app .choices21{padding-inline:6px;border-block:1px dotted #bfa679}
+#app .choices21 button{padding:4px 8px;min-height:44px;background:none;border:0;color:#1a4166;font:15px/1.6 serif;white-space:normal;max-width:100%}
+#app .choices21 button[aria-pressed=true]{background:#ac3921;color:white;text-decoration:none}
+#app .copy21{max-height:min(35vh,254px);overflow-y:auto;scrollbar-color:#b3986a #e6dbb8;padding:10px 13px;white-space:pre-wrap;overflow-wrap:anywhere}
+#app .copy21 p,#app .copy21 b{color:#443427;background:transparent;font:16px/1.85 serif;letter-spacing:0;margin:4px 0}
+#app .copy21 b{font-weight:bold;color:#763523}
+#app .stamp21,#app .inkmark21,#app .hold21{display:inline-block;padding:2px 6px;line-height:1.6;letter-spacing:1px;font:14px/1.5 serif;white-space:nowrap;color:#9a351e;transform:rotate(-5deg);border:3px double currentColor;text-decoration:none}
+#app .hold21{color:#634a25;border:0;border-bottom:1px dotted;transform:none}
+#app .photo16{position:relative}
+#app .photo16 .inkmark21{position:absolute;bottom:-4px;right:-4px;background:#fff2d2;box-shadow:1px 2px 3px #30201455;transform:rotate(2deg);padding:1px 5px;border-width:1px}
+#app .done21 .photo16{filter:sepia(.18);box-shadow:none;transform:rotate(.75deg)}
+#app .letter21{border-bottom:1px dashed #aa4628;color:#883318}
+#app .envelope14>button:first-child{flex:1;min-width:0;line-height:1.7}
+#app .envelope14 .stamp21,#app .envelope14 .hold21{margin-left:9px}
+#app .envelope14 button+button{flex-shrink:0;min-height:44px}
+#app .proof16 button:not(.photo16){min-height:40px}
+#app .envelope14.closed21{box-shadow:none;background-color:#e4dabd}
+@media(max-width:520px){#app .proof16 button:not(.photo16){min-height:44px}#app .stamp21{letter-spacing:0;padding:1px 4px}}
+
+
+.token21 .knocked21{background:#95321e;color:#fff4c1;outline:1px solid #a74624}
+@media(prefers-reduced-motion:no-preference){
+ .token21 svg{transition:color .11s,background-color .14s}
+ .token21 .knocked21{animation:pressMark21 .32s ease-out}
+ @keyframes pressMark21{0%{transform:scale(1.15) rotate(-3deg)}38%{transform:scale(.95)}to{transform:none}}
+}
+#app .copies21 summary:focus-visible,#app .copy21:focus-visible{outline:2px solid #9a381f;outline-offset:-3px}
+#app .sill21 button:focus-visible,#pop .sill21 button:focus-visible{outline:2px solid #d38b28;outline-offset:-2px}
+#app .sill21,#pop .sill21{scroll-margin-top:64px}
+#app .score21,#pop .score21{min-height:44px}
+#app .glass21 button:active{color:#fff5ce}
+@media(max-width:500px){.sill21 .glass21 button{touch-action:manipulation}#app .sill21 .say21{gap:5px;justify-content:space-evenly}}
+
+
+@media(max-height:460px) and (min-width:545px){
+ #pop:has(.sill21){padding:6px 12px;max-height:96dvh;max-width:min(94vw,785px)}
+ #pop:has(.sill21) h2{margin:0;font-size:18px;line-height:2}
+ #pop:has(.sill21) .close{padding:0;width:42px;line-height:36px}
+ #pop .sill21{display:grid;grid-template-columns:minmax(178px,41%) 1fr;gap:2px 16px;max-width:100%;align-items:center;padding:6px;margin:0;font-size:16px;line-height:1.5}
+ #pop .sill21 .glass21{grid-row:1/4;height:clamp(116px,40dvh,164px);margin:4px 0 10px}
+ #pop .sill21 p{margin:0}
+ #pop .sill21 button{justify-self:start;padding-block:2px}
+ #pop .glass21 svg{width:44px}
+ #app .glass21{height:128px;margin-block:7px 14px}
+ #app .glass21 svg{width:46px}
+ #app .sill21 p{margin-block:0 4px;line-height:1.5}
+ #app .sill21 .head21{font-size:15px}
+ #app .sill21{padding-block:5px}
+}
+
+@media(max-width:544px) and (max-height:660px){
+ #pop:has(.sill21){padding:9px 12px;max-height:94dvh}
+ #pop:has(.sill21) h2{margin-block:4px 8px;font-size:19px}
+ #pop .sill21{margin:0;padding:8px}
+ #pop .glass21{height:clamp(115px,25dvh,150px);margin:4px 0 14px}
+}
+

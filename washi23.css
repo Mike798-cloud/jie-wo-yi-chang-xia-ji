@@ -1,0 +1,392 @@
+/* 月见川　收在书脊上的六件小物 */
+:root{--press23:repeating-linear-gradient(86deg,#79421205 0 1px,transparent 1px 4px),radial-gradient(#87562118 .7px,transparent .9px) 0 0/4px 5px;--mincho23:"Noto Serif CJK SC","Songti SC","SimSun",serif}
+.mark23{display:inline-block;flex:none;vertical-align:middle;width:2em;aspect-ratio:1;background:url(art/things23.webp) var(--ix) var(--iy)/400% 400% no-repeat;mix-blend-mode:multiply;pointer-events:none}
+#bar,#bar.quiet14{font:16px/1.25 var(--mincho23);background:var(--press23),linear-gradient(#fffae9,#f7edd3);gap:0;padding:0 max(4px,1vw);border:0;border-bottom:3px double #977446;box-shadow:0 2px 7px #1a151238;color:#223754;isolation:isolate}
+#bar b{font:700 18px var(--mincho23);color:#223754;letter-spacing:.13em;margin-right:3vw}
+#bar b em{font:inherit;font-size:15px;border:1px solid #a13a26;color:#a13a26;padding:0 3px;display:inline-block;transform:rotate(-3deg)}
+#bar button,#bar button:hover{position:relative;display:inline-flex;gap:6px;align-items:center;justify-content:center;background:none;box-shadow:none;min-height:47px;line-height:1.25;border:none;padding:4px clamp(9px,1.25vw,22px);font-size:15px;letter-spacing:.06em;color:inherit;text-decoration:none}
+#bar button:before{content:"";position:absolute;inset:23% auto 23% 0;border-left:1px dotted #a88c68}
+#bar button .mark23{width:32px;transition:transform .22s ease;transform:rotate(-4deg)}
+#bar button:nth-of-type(even) .mark23{transform:rotate(4deg)}
+#bar button sup{font:700 12px/17px Georgia,serif;color:#fff7e4;background:#a82d1d;min-width:17px;text-align:center;position:absolute;left:calc(50% - 16px);top:4px;border-radius:47% 54% 48% 39%;transform:rotate(7deg);padding:0 2px}
+#bar button[aria-pressed=false] .mark23{filter:saturate(.3)}
+#bar button[aria-current],#bar button:hover,#bar button:focus-visible{color:#972e24;background:linear-gradient(180deg,#f6d09200 10%,#eeb66451)}
+#bar button[aria-current]:after{content:"";position:absolute;bottom:0;height:4px;left:8%;right:8%;background:#a63221;clip-path:polygon(0 62%,83% 0,100% 35%,85% 90%,4% 100%)}
+#bar button:hover .mark23,#bar button:focus-visible .mark23{transform:translateY(-2px) rotate(7deg)}
+#bar button:hover:not(:focus-visible){outline:none}
+#bar button:active .mark23{transform:translateY(1px)}
+@media(max-width:900px){#bar b{display:none}#bar button{padding:4px 9px}}
+@media(max-width:680px){
+ #bar{padding:1px 0;align-items:stretch}
+ #bar button,#bar button:hover{flex:1;flex-direction:column;gap:1px;padding:3px 0;font-size:12px;letter-spacing:0;max-width:78px;min-width:0}
+ #bar button .mark23{width:27px}
+ #bar button sup{top:0;left:calc(50% + 4px);font-size:11px;line-height:15px;min-width:15px}
+ #bar button:before{inset:24% auto 16% 0}
+ #bar button[aria-current]:after{height:2px}
+}
+#app .wood14:not(.pencil14) .draft14,#pop .wood14:not(.pencil14) .draft14{opacity:.77;filter:grayscale(.88) sepia(.12);mix-blend-mode:normal}
+#app button.over14,#pop button.over14,#app button.over14:hover,#pop button.over14:hover{box-shadow:none;border-radius:0;outline:none;background:transparent;transition:none}
+:is(#app,#pop) button.over14:is(:hover,:focus-visible):before,:is(#app,#pop) button.over14:is(:hover,:focus-visible):after{content:"";position:absolute;width:clamp(10px,1.5vw,20px);aspect-ratio:1;border:solid #fff1a9;filter:drop-shadow(0 1px 1px #48200c) drop-shadow(0 -1px 1px #48200c)}
+:is(#app,#pop) button.over14:is(:hover,:focus-visible):before{left:4%;top:3%;border-width:3px 0 0 2px;transform:rotate(-5deg)}
+:is(#app,#pop) button.over14:is(:hover,:focus-visible):after{bottom:3%;right:4%;border-width:0 2px 3px 0;transform:rotate(-5deg)}
+:is(#app,#pop) button.over14:focus-visible{outline:2px dashed #fff7c7;outline-offset:-3px;box-shadow:0 0 0 1px #291831}
+@media(hover:none){:is(#app,#pop) button.over14:hover:not(:focus-visible):before,:is(#app,#pop) button.over14:hover:not(:focus-visible):after{display:none}}
+
+/* 手帐，记事和夹页 */
+#pop{font-family:var(--mincho23);background:var(--press23),#fff9e7;border:1px solid #986038;box-shadow:inset 0 0 0 3px #fff6dc,inset 0 0 0 4px #b49160,1px 3px #e1cea5,2px 5px #826842,0 12px 55px #0a111c75;scrollbar-width:thin;scrollbar-color:#b39971 #f5eccf;overscroll-behavior:contain}
+#pop::backdrop{background:#101732a8;backdrop-filter:blur(2px)}
+#pop>h2{color:#553429;line-height:1.5;font-size:21px;letter-spacing:.06em;margin:9px 0 18px;padding-bottom:8px;border-bottom:3px double #b3986d}
+#pop .close{position:relative;z-index:3;display:grid;place-items:center;border:none;text-decoration:none;font:25px/1 serif;width:44px;height:47px;margin:-15px -8px 0 5px;background:linear-gradient(90deg,#90302b 7%,#b34534 12%,#a4382b 88%,#862b27 94%);color:#fff6d6;padding:0 0 6px;clip-path:polygon(0 0,100% 0,97% 100%,50% 82%,2% 100%)}
+#pop .close:is(:hover,:focus-visible){background:#64211c;text-shadow:0 0 6px white}
+#pop:has(>.book23){padding:0;border:5px solid #374856;border-radius:4px;max-width:min(94vw,800px);max-height:92dvh;background:#fcf3dc;box-shadow:0 2px 0 #ae946c,0 5px 0 #e8d4a6,1px 7px 0 #394552,4px 17px 50px #130b0888}
+#pop:has(>.book23)>h2{display:none}
+#pop:has(>.book23)>.close{position:absolute;right:14px;top:0;margin:0}
+.book23{isolation:isolate;background:var(--press23),linear-gradient(90deg,#efdcb5,#fff6de 4%,#fffbea 98%,#ecd9b6);font-size:16px;line-height:1.7}
+.book23 header{background:#f9e6b9 url(art/leaf23.webp) center/100% 100% no-repeat;padding:3% 6%;aspect-ratio:4.58;border-bottom:1px solid #b0925f;font-size:16px;line-height:1.6}
+.book23 header small{color:#6b4733;letter-spacing:.2em}
+.book23 h3{font:700 clamp(24px,4vw,34px)/1.5 var(--mincho23);color:#303a49;letter-spacing:.19em;margin:0}
+.book23 header>span{color:#8c3025;font-weight:bold;letter-spacing:.08em;font-size:14px}
+.spread23{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:linear-gradient(90deg,transparent 45%,#ac804413 49%,#86603947 49.95%,#faf4e0 50%,#ceb37352 50.4%,transparent 54%)}
+.spread23>div{min-width:0;padding:18px 8% 14px}
+.book23 h4,.notes23 label{font-size:18px;margin:0;color:#6f3121;letter-spacing:.09em;display:flex;align-items:center;gap:5px;min-height:38px}
+.book23 h4:before{content:"";width:21px;height:26px;background:linear-gradient(-135deg,transparent 6px,#a44529 6px 9px,#f0cf94 9px);box-shadow:-1px 2px #b99562}
+.fold23 .thread18{border:0;border-block:1px dashed #ac8b61;margin:6px 0 0;display:flex;align-items:center;gap:4px;padding:0;background:transparent}
+.fold23 ol{padding:0;list-style:none;margin:0}
+.fold23 li{display:flex;align-items:baseline;border-bottom:1px dotted #b9946e;gap:8px}
+.fold23 li small{font:italic 15px Georgia;color:#a1452d}
+#pop .book23 button,#pop .clipped button{font:16px/1.55 var(--mincho23);text-align:left;color:#203e58;min-height:42px;text-decoration:none;padding:6px 2px}
+#pop .book23 button:is(:hover,:focus-visible){color:#8a2f1c;background:#e7be6a47}
+.clips23{display:flex;gap:10px;align-items:center;color:#6f523b;padding:8px 0}
+.clips23 small{display:block}
+.clips23 .mark23{width:50px;transform:rotate(-8deg)}
+.notes23 .mark23{width:32px}
+#pop .notes23 textarea{background:linear-gradient(90deg,transparent 12px,#b454474d 12px 13px,transparent 13px),repeating-linear-gradient(transparent 0 29px,#8d9eaf82 29px 30px);font:17px/30px KaiTi,STKaiti,var(--mincho23);color:#243952;padding:0 4px 0 20px;border:0;border-top:1px solid #aaa795;resize:vertical;margin:8px 0;min-height:151px;max-height:38dvh}
+.count23{display:flex;justify-content:space-between;font-size:13px;color:#60533d}
+.notes23 p{margin:9px 0 0;line-height:1.78;font-family:KaiTi,var(--mincho23)}
+.book23>.memo21,.book23>.slip19,.book23>.cutHead15{margin:8px 5%}
+.tails23{border-top:3px double #c6a06d;display:grid;grid-template-columns:1fr 1fr;padding:7px 4% 12px;gap:10px;background:#f6e5bc78}
+.tails23 details,.tails23 details.wins15{margin:0;border:none;padding:0;font-size:15px}
+.tails23 summary{cursor:pointer;padding:9px 0;color:#643b23}
+#pop .tails23 button{display:block;border-bottom:1px dashed #c7a884;width:100%}
+#pop .backBook23{display:block;margin-bottom:8px}
+@media(max-width:620px){
+ .book23 header{aspect-ratio:auto;background-size:cover;background-position:55% center;padding:12px 5%;font-size:14px}
+ .book23 header>span{font-size:13px;letter-spacing:0}
+ .spread23,.tails23{display:block;background:none}.spread23>div{padding:9px 6%}
+ .fold23 ol:has(li:nth-child(3)){column-count:2;column-gap:14px}.fold23 li{break-inside:avoid;gap:5px}
+ #pop .book23 button{font-size:15px;min-height:44px}
+ .notes23{border-top:1px dashed #ba9662}
+ .clips23{padding:2px 0}.clips23 small{display:inline}.clips23 .mark23{width:40px}
+ #pop .notes23 textarea{min-height:120px;height:121px}
+ #pop:has(>.book23)>.close{right:6px}
+}
+.file23,.switch23,.files23{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.file23{background:#f5e3b891;padding:14px;border-block:1px dashed #ad8956}
+.file23 b{display:block;color:#27344e;font-size:18px}.file23 .mark23{width:60px;transform:rotate(-5deg)}
+.switch23{justify-content:space-between}.switch23 button{padding:6px 0;min-height:44px;text-underline-offset:5px;text-decoration-color:#9d8764}
+.switch23 .mark23{margin-right:8px}
+.files23 label{position:relative;cursor:pointer;overflow:hidden;display:inline-flex;align-items:center;color:#243a52;border-bottom:1px dashed #9f8359;min-height:44px;padding:4px 9px}
+.files23 label:focus-within{outline:2px solid #aa431f}
+.files23 input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.restart23{margin-top:16px;text-align:right;border-top:1px dotted #be9974}
+.restart23 button{color:#903923;min-height:44px}
+@media(max-width:600px){#pop:not(:has(>.book23)){padding:13px 14px}.switch23{gap:0}.files23{gap:6px}}
+
+
+/* 海风邮便。信箱是海蓝的，桌上每张便条有自己的纸色。 */
+body.mail{background-color:#bad1d4;background-image:linear-gradient(#e3efed66,#72929c1a),repeating-radial-gradient(ellipse at bottom,#fff2 0 1px,transparent 2px 5px);background-size:auto,28px 14px}
+#app .mailweb{max-width:1020px;background:#edf3f1;border:1px solid #6f8b96;box-shadow:0 3px #a5b2a9,0 8px 18px #22465335;margin:16px auto 20px;--ink:#164570;--rule:#9fada9}
+#app .mailtop{background:#154e7c url(art/sea23.webp) center/100% 100%;position:relative;display:flex;align-items:center;aspect-ratio:4.58;color:#fff8de;font:700 clamp(25px,3.5vw,38px)/1.27 var(--mincho23);letter-spacing:.06em;padding:0 4% 4%;border-bottom:5px double #f5eac6;text-shadow:0 2px 3px #0d2648}
+#app .mailtop small{float:none;display:block;font:500 14px/2.2 var(--mincho23);letter-spacing:.2em;color:#fffadf}
+#app .mailtop i{font:italic 700 .83em Georgia;letter-spacing:.015em}
+#app .mailgrid{grid-template-columns:minmax(165px,20%) minmax(0,1fr)}
+#app .mailgrid>aside{background:var(--press23),#e8f0e9;box-shadow:inset -3px 0 #c5d4c7;border-right:1px solid #9eb4b8;padding:14px 11px}
+#app .mailgrid aside nav{background:none;border:0}
+#app .mailgrid aside nav button{display:flex;align-items:center;gap:8px;font:700 16px/1.4 var(--mincho23);color:#294865;border:0;border-bottom:1px dotted #a3afa8;background:none;min-height:52px;text-decoration:none;padding:5px 7px;box-shadow:none}
+#app .mailgrid aside nav button .mark23{width:34px}
+#app .mailgrid aside nav button:before{display:none}
+#app .mailgrid aside nav button:is(:hover,[aria-current],:focus-visible){color:#87321f;background:linear-gradient(174deg,transparent 15%,#f3d18c71 18% 81%,transparent 86%)}
+#app .mailgrid aside nav button[aria-current] .mark23{transform:rotate(-9deg)}
+.mailgrid .quota{text-align:center;font:14px/1.7 Georgia,var(--mincho23);letter-spacing:.05em;border:0;margin:12px 0;color:#42616b}
+.mailgrid .lettershelf{background:var(--press23),#fff1bf;box-shadow:1px 3px 5px #57432433;font-family:var(--mincho23);position:relative;margin-top:25px;transform:rotate(-2deg)}
+.mailgrid .lettershelf:before,.notice23:before{content:'';position:absolute;top:-8px;left:35%;height:18px;width:31%;background:repeating-linear-gradient(45deg,#bd693456 0 3px,#fff0c644 3px 9px),#e3c2798a;transform:rotate(-6deg);clip-path:polygon(0 0,100% 0,98% 46%,100% 66%,98% 100%,0 100%,2% 67%,0 43%,1% 24%)}
+.mailgrid .lettershelf button{text-decoration-style:dotted;text-decoration-color:#906c50;padding:7px 0}
+#app .mailgrid>.reading{background:linear-gradient(#ebf3f380,#fffefa 250px),#fffefa;padding:18px clamp(12px,2.3vw,30px) 24px}
+#app .mailgrid .reading>h2{font:700 20px/1.7 var(--mincho23);border-bottom:3px double #49738a;letter-spacing:.05em;color:#274865}
+#app .mailtools22{background:#e8f0ed;border:none;border-bottom:1px solid #98b3af;padding:4px}
+#app .mailtools22 input{border:1px solid #9aafac;box-shadow:inset 1px 2px 3px #254d5112;background:#fffdf5}
+#app .mailtools22 button{font-size:14px;border:0;font-family:var(--mincho23);padding:7px;text-decoration:none}
+#app .mailtools22 .marked{background:#24546a!important;color:#fffbe2!important;clip-path:polygon(2% 6%,100% 0,96% 100%,0 96%)}
+#app .mailfields{border:0;background:#f2f5f1;border-bottom:1px solid #abc1bd}
+#app .mailrow{border-bottom:1px dotted #acc3c6}
+#app .mailrow.cursor22{background:#f9efd5;box-shadow:inset 3px 0 #bb492b}
+#app .mailrow button{background:none;min-height:44px}
+#app .mailrow button:hover{color:#8c3422;background:#f3d39242}
+#app .mailrow button.hot{color:#8b3325}
+.mailweb footer{margin-top:0}
+#app .notice23,#app .paperMail22,#app #peek22:not(:empty){position:relative;isolation:isolate;font-family:var(--mincho23);background:var(--press23),#fffae9;box-shadow:1px 2px 2px #5b451920,0 6px 14px #73583614;border:1px solid #d4cbb2;padding:clamp(14px,2vw,26px);margin:12px 0 26px;color:#333e45}
+#app .notice23{background:linear-gradient(90deg,transparent 10px,#ab433740 10px 11px,transparent 11px),var(--press23),#fff5d7;box-shadow:1px 2px 1px #d2c198,3px 5px 0 #eee5c9,4px 8px 14px #48361e1f}
+#app .notice23:before{left:39%;width:21%;height:25px;top:-12px;transform:rotate(-3deg)}
+#app .notice23 h2,#app .paperMail22 h2{padding:6px 0 10px;margin:0;font:700 20px/1.6 var(--mincho23);letter-spacing:.05em;color:#483121;border:0;border-bottom:3px double #b9a37e}
+#app .notice23 h2 span{float:right;color:#844530;font:15px/2 var(--mincho23)}
+.notice23 p .mark23{float:right;width:clamp(85px,10vw,132px);margin:0 1% 0 12px;transform:rotate(8deg)}
+#app .notice23 p,#app .paperMail22 p{padding:0;margin:13px 0;font:17px/2 var(--mincho23);text-align:start;overflow-wrap:anywhere}
+#app .notice23 p:last-child{margin-bottom:0;border-top:1px dashed #a69471;padding-top:10px;clear:both}
+#app .paperMail22,#app #peek22:not(:empty){border-top:0;margin-top:20px;padding-top:26px}
+#app .paperMail22:before,#peek22:not(:empty):before{content:"";position:absolute;inset:0 0 auto;height:6px;background:repeating-linear-gradient(-54deg,#aa4331 0 11px,#fffbef 11px 20px,#356589 20px 31px,#fffbef 31px 40px)}
+#app .paperMail22 .routing22{border:0;border-bottom:1px dotted #a88e6a;background:none;position:relative;color:#475866;padding:8px 56px 8px 0}
+.routing22:after{content:"";position:absolute;right:0;top:8px;width:59px;aspect-ratio:1;background:url(art/things23.webp) 66.6667% 100%/400% 400%;mix-blend-mode:multiply;transform:rotate(7deg)}
+#app #peek22:not(:empty){padding:14px 16px 10px}
+#peek22 .peekHead22{padding:6px 0 8px;background:none;border-bottom:1px dotted #bfa670}
+#peek22 .peekHead22 small{background:#346075}
+#app #peek22 .peekBody22{background:none;padding:7px 0 0}
+#app #peek22 .peekBody22 p{font:16px/1.85 var(--mincho23)}
+#app .names22 button{border:0;border-bottom:1px dotted #9fb1ae;background:transparent;font-family:var(--mincho23);gap:4px}
+#app .names22 button:is(:hover,:focus-visible){background:#f7ecd1}
+#app .names22 button small{text-align:right;color:#86512c}
+@media(max-width:740px){
+ #app .mailweb{margin-top:0;border-inline:0}
+ #app .mailtop{min-height:104px;font-size:clamp(17px,5.1vw,25px);background-size:cover;background-position:52% 50%;padding:0 0 6% 3%}
+ #app .mailtop small{font-size:11px;letter-spacing:.06em}
+ #app .mailgrid{display:block}
+ #app .mailgrid>aside{border:none;border-bottom:1px solid #c5cfbd;box-shadow:none;padding:2px 5px 0}
+ #app .mailgrid aside nav{display:flex;flex-flow:row nowrap;padding:0}
+ #app .mailgrid aside nav button{display:flex;flex:1;min-width:0;flex-direction:column;gap:0;padding:3px 0;font-size:14px;min-height:50px;justify-content:center}
+ #app .mailgrid aside nav button .mark23{width:31px}
+ #app .mailgrid .lettershelf{transform:none;display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;box-shadow:none;background:transparent;margin:0;padding:0}
+ #app .lettershelf:before,#app .quota{display:none}
+ #app .mailgrid .lettershelf button{min-height:40px;font-size:14px}
+ #app .mailgrid>.reading{padding:12px 10px 15px}
+ #app .notice23{padding-left:19px}
+ #app .notice23 h2{font-size:17px}#app .notice23 h2 span{font-size:13px}
+ #app .notice23 p,#app .paperMail22 p{font-size:16px;line-height:1.9}
+ .notice23 p .mark23{width:71px;margin-left:6px}
+ #app .mailtools22{padding:4px}
+ #app .mailtools22 .tools12{display:flex;justify-content:space-evenly}
+ #app .mailtools22 button{min-width:44px}
+ #app #peek22:not(:empty){padding-inline:11px}
+}
+
+
+/* 各站保留自己的纸色、印色、题头和菜单。 */
+body{--red23:#943726;--blue23:#24466d;--low23:#734d31;--light23:#fff5d8;--cut23:polygon(.6% 6%,29% 4%,31% 6%,82% 1%,99.5% 5%,100% 95%,72% 96%,41% 99%,.3% 95%)}
+body.cake{--blue23:#942d44;--red23:#922538;--light23:#fff4dd}
+body.fish,body.tour{--blue23:#235557;--red23:#84321d;--light23:#f9f5da}
+body.club,body.diary{--blue23:#54427c;--red23:#983758}
+body.bbs{--blue23:#2e5445;--red23:#963f20}
+body.album,body.sky,body.photo{--blue23:#ffe6ae;--red23:#ffca8e;--light23:#273750;--low23:#fae2b0}
+#app :is(.web nav,.tabs,.lace aside,.web footer,.under,.place16) button:not(.crop){text-decoration:none;font-family:var(--mincho23);text-underline-offset:5px}
+#app .web footer,.under{letter-spacing:.035em;padding-block:9px}
+#app .web footer button{font-size:14px;min-height:40px;padding-inline:9px}
+#app .web footer button+button:before{content:'⁕';color:currentColor;opacity:.64;display:inline-block;padding-right:13px}
+#app :is(.web footer,.lace aside,.under,.place16) button:not(.crop):is(:hover,:focus-visible){text-decoration:underline;text-decoration-style:dotted}
+#app :is(.entry,.paperMail22) p.related23,#app .related23{display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px;white-space:normal}
+#app .related23 button,#app .tab14 button,#app .thread18 button,#app .place16 button{font-family:var(--mincho23);font-weight:500;line-height:1.55;padding:6px 4px;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-color:currentColor;text-underline-offset:5px;max-width:100%}
+#app .related23 button{color:var(--blue23);text-decoration:none;background:linear-gradient(177deg,transparent 62%,#d9b36c4a 64% 79%,transparent 82%);min-height:42px}
+#app .related23 button:before{content:"";display:inline-block;width:.48em;height:.48em;margin:0 .55em .1em .2em;border:1px solid currentColor;background:#b04329;transform:rotate(45deg);box-shadow:inset 0 0 0 1px #ffedc6}
+#app .related23 button:hover{background-color:#bf864a20;color:var(--red23)}
+#app .thread18{background:var(--press23),#fff5d9;border:0;border-left:3px double #b76038;box-shadow:1px 2px 3px #44231426;display:flex;align-items:center;gap:5px;padding:3px 10px}
+#app .thread18 button{color:#534126;text-decoration-color:#bd8249;font-weight:500;max-width:89%}
+#app .thread18 .fish15{flex:none}
+#app .tab14 button{font-size:15px;min-height:44px}
+#app .tab14 button:before{content:"";width:12px;height:21px;vertical-align:middle;display:inline-block;margin-right:6px;background:#a73e30;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);transform:rotate(5deg)}
+#app .tab14 button:hover:before{transform:rotate(-3deg)}
+#app .town .tabs{padding:2px 5px;border-color:#c6a46d;border-block:3px double #c6a46d;background:repeating-linear-gradient(90deg,#fce9a30c 0 1px,transparent 1px 3px),#163b66}
+#app .tabs button{min-height:40px;color:#fff4d5;padding:5px 9px;letter-spacing:.08em}
+#app .tabs button:is(:hover,:focus-visible,[aria-current]){color:#58251e;background:#ffebbb;clip-path:var(--cut23)}
+#app .bbsweb{padding:0;border:1px solid #9f9173;background:var(--press23),#faf5e4}
+#app .strip12{aspect-ratio:4.58;min-height:118px;border:0;border-bottom:4px double #dcae6c;background:#151f42 url(art/fair23.webp) center/cover}
+#app .strip12 button{margin:0;left:4%;top:42%;font-family:var(--mincho23);color:#fff5ce;text-shadow:0 1px 4px #150e09;box-shadow:0 2px 3px #0e0e1e47;border:1px solid #dcac62;outline:1px solid #dcac62;outline-offset:3px;background:#111e39ee;transform:translateY(-42%) rotate(-1deg);letter-spacing:.07em}
+#app .strip12 button:hover{background:#572721e8}
+#app .bbsweb>.reading{padding:6px clamp(10px,2.4vw,26px)}
+#app .bbsweb nav{background:#ebdfbd;border-bottom:3px double #ad9461;justify-content:center}
+#app .bbsweb nav button{color:#2a493f}
+#app .bbsweb nav button:is([aria-current],:hover){background:#365247;color:#fff5ce;clip-path:var(--cut23)}
+#app .threadbar{color:#7e3725;background:none;border:0;text-decoration:underline dotted;text-underline-offset:5px;padding:12px}
+#app .clubweb nav{gap:4px 6px;padding:8px}
+#app .clubweb nav button{font:16px/1.45 var(--mincho23);border:1px dashed #a1566a;box-shadow:1px 2px 0 #cf789557;transform:rotate(-1deg);padding:5px 10px;color:#54345c}
+#app .clubweb nav button:nth-child(even){transform:rotate(1deg);border-color:#609eaf}
+#app .clubweb nav button:hover,#app .clubweb nav button[aria-current]{background:#944367;color:#fffbed}
+#app .skygrid nav button,#app .darkroom nav button{line-height:1.6;padding:8px 10px}
+#app .skygrid nav button:is(:hover,[aria-current]){background:#fbd19e;color:#452955;clip-path:var(--cut23)}
+#app .darkroom nav button:is(:hover,[aria-current]){border-left:4px solid #c5683b;background:#f5deaa;color:#38251a}
+#app .fishweb>nav button,#app .tourweb>nav button{color:#215958;letter-spacing:.045em}
+#app .fishweb>nav button:is(:hover,[aria-current]),#app .tourweb>nav button:is(:hover,[aria-current]){color:#772d1b;background:linear-gradient(175deg,transparent 35%,#e7b66059 37% 68%,transparent 72%)}
+#app .lace aside button:not(.crop):is([aria-current],:hover){background:#f8dddf;color:#6f2851}
+#app .clubweb .entry[data-paper=after] p{line-height:1.9}
+#app .mailgrid .nav{border:none;background:transparent;gap:9px;padding:0}
+#app .mailgrid .nav button{font-family:var(--mincho23);text-decoration:underline dotted;text-underline-offset:5px;min-height:42px}
+#app .mailgrid .nav button[aria-pressed=true]{color:#913e22}
+#app .mailgrid .reading:has(.notice23){padding-top:19px}
+#app button.cmd,#pop button.cmd,#app .craft16 .cmd,#app .hang20 button.cmd{background:var(--press23),#92382c;color:#fff7db;border:1px solid #632c20;outline:1px solid #ffdc9a;outline-offset:-4px;padding:8px 16px;min-height:44px;font:600 16px/1.55 var(--mincho23);letter-spacing:.04em;text-decoration:none;box-shadow:1px 2px 1px #5928102e;border-radius:2px 4px 2px 3px;max-width:100%;white-space:normal}
+#app :is(.town,.tourweb,.fishweb,.mailweb) button.cmd{background:var(--press23),#214b5c;border-color:#193a47}
+#app button.cmd:hover,#pop button.cmd:hover,#app .cmd:focus-visible,#pop .cmd:focus-visible{background-color:#66261a;box-shadow:0 0 0 2px #d99744}
+#app :is(.tools16,.choices) button:not(.cmd,.crop,.point){font:16px/1.5 var(--mincho23);min-height:42px;text-decoration:none;border:0;border-bottom:1px dashed #a88a62;color:inherit;padding:6px 9px;background-color:transparent}
+#app :is(.tools16,.choices) button:not(.cmd,.crop,.point):is(:hover,:focus-visible){background:#c69c5336}
+#app :is(.tools16,.choices) button:is(.marked,[aria-pressed=true]){background:var(--press23),#90372a!important;outline:0;color:#fff7dc!important;clip-path:var(--cut23);text-decoration:none;border:none}
+#app :is(.tools16,.choices) button:focus-visible{box-shadow:inset 0 0 0 3px #ce8736}
+#app .craft16 .tools16{margin:6px 0;gap:4px}
+#app .craft16:not(.craft1){background:var(--press23),#fcf2d8;border-color:#ad885c;box-shadow:2px 3px #ceaf7957}
+#app .craft16 h3{font-family:var(--mincho23);letter-spacing:.13em}
+#app .craft0 .stove16{overflow:hidden;background:linear-gradient(90deg,#36110599,#200c039c 48%,#3110044f),url(art/season0.webp) center 67%/cover}
+#app .stove16 svg{display:block;margin:auto;height:clamp(178px,22vw,255px);width:auto;max-width:100%}
+#app .stove16 b{right:8px;bottom:9px;transform:rotate(-3deg);padding:1px 10px;border:1px solid #9a5324;box-shadow:0 2px 4px #401d18}
+#app .board16{padding:9px;gap:8px;background:#582f17 url(art/cedar23.webp) 100% 100%/218% auto;box-shadow:inset 0 0 0 2px #30170e,inset 0 0 0 4px #ecbb7270,1px 3px 5px #61341160}
+#app .board16>div{background:#260f05ad;box-shadow:inset 2px 4px 6px #190c07;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+#app .board16 span{aspect-ratio:auto;color:#ebc484a6;min-height:114px;font:23px/1 serif}
+#app .board16 button:first-child,#app .loose16 button{font:15px/1.25 var(--mincho23);padding:4px;margin:0;border:none;background:transparent}
+#app .loose16 button{color:#593119;transform:rotate(-2deg)}
+#app .loose16 button:nth-child(2){transform:rotate(3deg)}
+#app .board16 button:first-child{color:#ffe2a1}
+#app .board16 button+button{padding:5px 0;font-size:14px;min-height:38px;border-top:1px dotted #dab7896b;text-decoration:none;color:#f8d999}
+#app .board16 svg,#app .loose16 svg{width:100%;height:auto;max-width:140px;max-height:none;margin:auto auto 6px;box-shadow:0 2px #5e2c13,1px 3px 3px #28150cb8}
+#app :is(.board16,.loose16) button:hover svg{filter:brightness(1.12)}
+
+
+#app .mailtop,#app .strip12{width:100%;max-width:100%}
+#app .board16{background-size:215% 215%}
+body.album #app>.nav{background:repeating-linear-gradient(90deg,#fff1 0 1px,transparent 1px 5px),#15243c;border-block:3px double #c29e61;font:16px/1.6 var(--mincho23);padding:4px 3%;gap:3px 10px}
+body.album #app>.nav h2{font-size:21px;letter-spacing:.12em;color:#ffe4a9;margin:0 auto 0 0;padding-left:14px;border-left:5px solid #b94f39}
+body.album #app>.nav b{margin-right:auto;font-weight:500}
+body.album #app>.nav button{min-height:38px;padding:6px 10px;background:none;color:#ffe1ac;letter-spacing:.06em;text-decoration:none}
+body.album #app>.nav button[data-do^="!year"]{font:17px Georgia;border-bottom:1px dashed #e5b97678}
+body.album #app>.nav button:is(:hover,.marked,:focus-visible){background:#f7dfa4!important;color:#69322b!important;clip-path:var(--cut23)}
+body.album #app>.nav input{accent-color:#f7bd69;max-width:40vw}
+body.album #app>.nav button:is([data-do="!plus"],[data-do="!minus"]){background:#223856;border:1px solid #baa47a;font-size:19px;line-height:1;width:39px}
+body.album #app .talk:not(.market18,.hush17) button:not(.cmd,.take18,.over14,.crop,.memory button),#app .bank22 button{font:17px/1.6 var(--mincho23);min-height:44px;position:relative;border:none;background:linear-gradient(175deg,transparent 62%,#d792432c 63% 79%,transparent 81%);color:#ffe6ab;padding:7px 13px;text-decoration:none}
+body.album #app .talk:not(.market18,.hush17) button:not(.cmd,.take18,.over14,.crop,.memory button):is(:hover,:focus-visible),#app .bank22 button:is(:hover,:focus-visible){color:#fff9dc;background:#803729;outline:1px solid #f3c581;outline-offset:-4px}
+body.album[data-sheet=album] #app>.talk{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 11px;padding:12px 6px;background:linear-gradient(#24334f,#131d34)}
+body.album[data-sheet=album] #app>.talk button:before{content:'✥';color:#e5865f;margin-right:6px}
+@media(max-width:680px){
+ #app .web footer button{font-size:13px;padding-inline:4px}
+ #app .web footer button+button:before{padding-right:6px}
+ #app .tabs button,#app .clubweb nav button{font-size:14px;min-height:41px;padding:6px}
+ #app .related23{gap:0 3px}
+ #app .related23 button{font-size:15px;padding-inline:3px}
+ #app .strip12 button{font-size:17px}
+ #app .craft16 .tools16 button:not(.cmd){font-size:15px;padding:5px;min-width:28%}
+ #app .board16{padding:6px;gap:5px}
+ #app .board16 button+button{font-size:13px;min-height:42px}
+ body.album #app>.nav{font-size:14px;gap:2px 5px;justify-content:center}
+ body.album #app>.nav h2{font-size:18px}
+ body.album #app>.nav button{padding:4px 6px;letter-spacing:0}
+ body.album #app>.nav b{width:100%;text-align:center}
+ body.album #app>.nav input{width:calc(100% - 108px);max-width:none}
+ body.album #app>.nav button[data-do^="!year"]{width:22%;font-size:16px}
+ body.album[data-sheet=album] #app>.talk{gap:2px;padding:4px 0}
+ body.album #app .talk:not(.market18,.hush17) button:not(.cmd,.take18,.over14,.crop,.memory button),#app .bank22 button{font-size:15px;padding:4px 7px}
+}
+@media(prefers-reduced-motion:reduce){#bar button .mark23{transition:none!important}}
+
+
+/* 画卷的移窗 */
+#app .guide23{position:relative;isolation:isolate;width:clamp(148px,21vw,236px);margin:2px 5px;overflow:hidden;outline:1px solid #af9664;box-shadow:0 2px 5px #090d1b}
+.thumb23{position:relative;aspect-ratio:3.75;overflow:hidden;pointer-events:none}
+.thumb23 :is(img,.wood14){width:100%;position:absolute;top:50%;transform:translateY(-50%)}
+.thumb23 .cord20{display:none}
+.thumb23 i{display:block;position:absolute;inset:0 auto 0 0;border:2px solid #ffe39b;box-shadow:0 0 0 450px #0b162fad,inset 0 0 0 1px #2818098a}
+#app .guide23 #slider{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:100%;margin:0;opacity:0;touch-action:none;cursor:grab}
+#app .guide23:has(:focus-visible){outline:3px solid #ffce81}
+#app .guide23:active #slider{cursor:grabbing}
+body.album #app>.nav button:disabled{opacity:.48;cursor:default}
+body.album #app>.nav button[data-do="!plus"]{order:2}
+body.album #app>.nav .guide23{order:1}
+body.album #app>.nav button[data-do^="!year"]{order:3}
+@media(max-width:680px){
+ body.album #app>.nav .guide23{width:calc(100% - 112px);max-width:295px}
+ body.album #app>.nav:has(.guide23[hidden]) button[data-do^="!year"]{width:auto}
+}
+@media(min-width:681px) and (max-width:970px){
+ body.album #app>.nav:has(.guide23:not([hidden])) b{width:100%;text-align:center}
+ body.album #app>.nav{justify-content:center}
+}
+
+
+/* 画稿台的旧物 */
+#app .entry:not(.notice23) p>.mark23{width:clamp(64px,9vw,104px);float:right;transform:rotate(5deg);margin:1px 3px 8px 13px}
+#app .entry:has(p>.mark23){display:flow-root}
+#app .entry p.shops23{display:flex;align-items:center;border-bottom:1px dashed #bca682;padding:4px 0;gap:4px 12px;margin:0;font-size:15px;line-height:1.55;justify-content:space-between}
+#app .shops23 button{font:16px/1.4 var(--mincho23);text-align:left;display:flex;align-items:center;gap:8px;flex-shrink:0;text-decoration:none;color:#24426a}
+.shops23 .mini22{width:50px}
+#app .shops23 button:hover{text-decoration:underline dotted;text-underline-offset:4px}
+#app .entry.extra23,#app .entry.bulletin23,#app .entry.atelier23,#app .entry.drawer23{font:16px/1.9 var(--mincho23);margin:16px auto;border:1px solid #c9b692;background:var(--press23),#fcf5dc;box-shadow:1px 2px 3px #57351730;padding:4%;color:#443c30;display:flow-root}
+#app .entry.extra23{color:#322e25;background:var(--press23),#f0e9ce;border:none;box-shadow:inset 0 0 22px #62481420,1px 3px 4px #57351721}
+#app .entry:is(.extra23,.bulletin23,.atelier23,.drawer23) h2{font:700 21px/1.6 var(--mincho23);background:none;color:#50341f;padding:0 0 6px;border:none;border-bottom:1px dashed #9e7650;letter-spacing:.065em}
+#app .entry.extra23 h2{color:#2b2823;font-size:clamp(21px,3.4vw,35px);letter-spacing:.21em;border-block:4px double #463e32;text-align:center;margin:0;padding:4px 0}
+.extra23 h2 em{color:#8d241c;font:700 .63em/1.35 var(--mincho23);display:inline-block;vertical-align:middle;border:3px double;padding:0 3px 0 6px;transform:rotate(-6deg)}
+#app .extra23 p:first-of-type{text-align:center;font-size:14px;margin:4px auto;border-bottom:1px solid #605b4f}
+#app .extra23 p:nth-of-type(2){font:700 clamp(19px,2.4vw,25px)/1.6 var(--mincho23);margin-block:11px;text-align:center}
+#app .extra23 figure{float:right;width:51%;margin:5px 0 10px 16px;border-block:1px solid #83775d;padding:5px 0}
+.extra23 figure img{mix-blend-mode:multiply;filter:grayscale(.75) contrast(1.23)}
+.extra23 figure figcaption{font-size:13px}
+#app .extra23 p:last-child{clear:both;border-top:1px solid #85785d}
+#app .entry.bulletin23{border-block:4px double #9b6037;background:var(--press23),#fff9e9}
+#app .entry.atelier23{background:linear-gradient(90deg,#e7d7b0 12px,transparent 13px),var(--press23),#fff8e7;padding-left:max(6%,25px)}
+.atelier23 figure{display:flex;gap:5px;margin:14px 0}
+.atelier23 figure div{background:#fdf7df;box-shadow:0 2px 4px #30170047;transform:rotate(-2deg);padding:4px;font:italic 14px Georgia;min-width:0}
+.atelier23 figure div:nth-child(2){transform:rotate(3deg)}
+.atelier23 figure img{aspect-ratio:1.55;object-fit:cover}
+#app .entry.drawer23{background:linear-gradient(#f9edce,#fff8e2);border-left:6px double #8c5932;max-width:610px}
+#app .drawer23 p:last-child{margin-bottom:0}
+#app .envelope14{background-image:repeating-linear-gradient(-50deg,#bc573a 0 10px,#fce9c3 10px 18px,#456579 18px 28px,#fce9c3 28px 36px);background-size:100% 4px;background-repeat:no-repeat;box-shadow:1px 2px 0 #a5926955,1px 4px 6px #7956272e;padding-block:12px}
+#app .envelope14:nth-child(odd){transform:rotate(-.42deg)}
+#app .envelope14 button:first-child{font-family:var(--mincho23)}
+#app .entry[data-paper=stamp] p>.mark23{background-color:#fff4d4;mix-blend-mode:normal;border:4px solid #fff4d4;transform:rotate(6deg);box-shadow:0 2px 4px #060a24}
+#app .entry[data-paper=stamp] p>.mark23,#app .entry[data-paper=drafts] p>.mark23{width:75px}
+#app .entry p.related23{clear:both}
+@media(max-width:460px){
+ #app .shops23 button{gap:4px;font-size:14px;padding:4px}
+ .shops23 .mini22{width:36px}
+ #app .entry p.shops23{font-size:14px;gap:3px}
+ #app .extra23 figure{width:100%;float:none;margin:10px auto}
+ #app .entry.extra23 h2{letter-spacing:.14em}
+}
+body[data-sheet=souvenirs]{background:linear-gradient(#0f1929b8,#101729ef),#141e32 url(art/fair23.webp) center top/auto 70vh fixed no-repeat}
+.pocket23{width:min(94%,740px);color:#392e28;margin:clamp(12px,4vw,36px) auto;background:var(--press23),#fff5dc;border:5px solid #68422f;box-shadow:0 3px #e0c599,0 7px #574437,0 10px 28px #0006;font:17px/1.7 var(--mincho23)}
+.pocket23 header{position:relative;background:url(art/leaf23.webp) center/cover;padding:5% 6%;border-bottom:1px solid #a7865d;aspect-ratio:4.58}
+.pocket23 h2{font:700 clamp(20px,3.6vw,32px)/1.7 var(--mincho23);color:#553824;background:none;letter-spacing:.08em;border:0;margin:0}
+#app .pocket23 header button{color:#923a22;min-height:44px;padding:0 8px;text-decoration:underline dotted;font-size:16px}
+.pocketPage23{padding:10px 6% 26px}
+.pocketPage23 summary{list-style:none;display:flex;align-items:center;gap:18px;cursor:pointer;min-height:48px;border-bottom:1px dashed #c3a978}
+.pocketPage23 summary::-webkit-details-marker{display:none}
+.pocketPage23 summary i{font:italic 17px Georgia;color:#974625}
+.pocketPage23 summary:after{content:'＋';margin-left:auto;color:#94512e}
+.pocketPage23 details[open] summary:after{content:'−'}
+.pocketPage23 details[open] summary{font-weight:700;color:#8c301b}
+.pocketPage23 figure{margin:18px auto 20px;background:#fffdf4;padding:9px;box-shadow:1px 3px 7px #49271145;max-width:470px;transform:rotate(-.8deg)}
+.pocketPage23 figcaption{font:17px/1.7 KaiTi,var(--mincho23);padding:10px 6px 2px;overflow-wrap:anywhere}
+.pocketPage23 img{aspect-ratio:1.78;object-fit:cover}
+.light23{display:flex;align-items:center;justify-content:center;gap:6%;padding:36px 0}
+.light23 .mark23{width:30%;max-width:138px;transform:rotate(-9deg)}
+@media(max-width:580px){.pocket23 header{padding:8px 5%}.pocket23 h2{font-size:19px}}
+
+
+/* 扇骨与铅笔的两种笔触 */
+#pop .fan18,#app .fan18{background:var(--press23),#fff3d8;line-height:1.75;border-block:1px dashed #a88963;position:relative}
+#pop .fan18 svg,#app .fan18 svg{width:clamp(82px,28%,154px);overflow:visible}
+#pop .fan18 button,#app .fan18 button{border-bottom:1px dotted #9f5d40;text-decoration:none;padding:6px;margin-inline-end:5px;color:#79301c}
+#pop .fan18 button:hover,#app .fan18 button:hover{background:#f6ddaa}
+#pop .fan18 small{line-height:1.45;display:block}
+#pop .fan14{margin:18px 0 12px;box-shadow:0 0 0 4px #fffef4,0 2px 9px #4e261b54}
+#pop>button:not(.cmd,.close){min-height:44px;font:16px/1.5 var(--mincho23);text-decoration:underline dotted;text-underline-offset:5px}
+@media(prefers-reduced-motion:no-preference){
+ .pencil23{stroke-dasharray:210;animation:trace23 .78s ease-out both}
+ @keyframes trace23{from{stroke-dashoffset:210}to{stroke-dashoffset:0}}
+ #pop[open]>.book23 .fold23,#pop[open]>.book23 .notes23{animation:leafOpen23 .24s ease-out both;transform-origin:right}
+ #pop[open]>.book23 .notes23{transform-origin:left}
+ @keyframes leafOpen23{from{transform:perspective(850px) rotateY(-9deg);opacity:.62}to{transform:none;opacity:1}}
+ .pocket23 details[open] figure{animation:tuck23 .32s ease-out both}
+ @keyframes tuck23{from{transform:translateY(-5px) rotate(-2deg);opacity:.5}to{transform:rotate(-.8deg);opacity:1}}
+}
+@media(max-width:410px){
+ #pop .fan18{gap:6px;padding:8px}
+ #pop .fan18 svg{width:24%}
+ #pop .fan18 button{font-size:15px}
+ #pop .leaf14 .fold23 li{line-height:1.45}
+}
+
+
+#app #pan:has(.wood14) button.over14:hover:not(:focus-visible)::before,#app #pan:has(.wood14) button.over14:hover:not(:focus-visible)::after{content:none;display:none}
+.shine23{fill:none;stroke:#ffeba8;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;opacity:0;pointer-events:none}
+.shine23.on23{stroke-dashoffset:0;opacity:.88}
+@media(prefers-reduced-motion:no-preference){.shine23{transition:opacity .17s}.shine23.on23{transition:stroke-dashoffset .4s ease-out,opacity .16s}}

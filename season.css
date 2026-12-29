@@ -1,0 +1,93 @@
+.place16{margin:0 0 10px;padding:2px 0;border-bottom:1px dotted currentColor;line-height:1.55;font-size:14px;text-align:left;overflow-wrap:anywhere}
+.place16 i{font:14px serif;background:#9c3428;color:white;padding:3px 6px}
+.place16 span{margin:0 5px}
+.proof16{display:flex;gap:15px;padding:13px 0;border-bottom:1px dashed #ac9874;align-items:center;text-align:left}
+.proof16>div{flex:1;min-width:0}
+#app .photo16{flex:0 0 32%;border:1px solid #b4a585;background:#fff9e9;box-shadow:1px 3px 4px #39261238;transform:rotate(-1deg);padding:5px}
+#app .photo16 img{width:100%;aspect-ratio:1.5;object-fit:cover;margin:0}
+#app .photo16:hover{filter:brightness(1.1)}
+.proof16 p{margin:2px 5px;line-height:1.55}
+.proof16 small{padding:2px;color:#a03424;border:1px solid}
+.margin16{margin:16px 0;color:#613924;text-align:left;padding:9px 14px;background:#fff2d3 repeating-linear-gradient(transparent 0 31px,#b69a6730 31px 32px);border-left:3px double #a75f48}
+.margin16 button{color:#623e34}
+.margin16 p{margin:5px 0}
+#app .craft16{padding:12px clamp(8px,2vw,22px);margin:15px auto;color:#302f2c;background:#f9eed6;border:3px double #aa8965;text-align:center;overflow-wrap:anywhere;max-width:620px;--ink:#65311a}
+#app .craft16 h3{margin:0 0 10px;color:inherit;font: bold 18px/1.6 serif;background:none;letter-spacing:2px}
+.craft16 hr{margin:10px 0;border:0;border-top:1px dashed #84796c}
+.craft16 button{min-height:42px;line-height:1.35;margin:1px;font-size:16px}
+#app .craft16 button.marked,#app .margin16 button.marked{color:#fff9e9;background:#9a3329;border-radius:0;text-decoration:none;outline:1px solid #a85432;outline-offset:-3px}
+.craft16 .cmd{color:#293750;background:#fff8e7}
+.tools16{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px}
+.tools16 button{min-width:24%}
+.stove16{position:relative;isolation:isolate;background:linear-gradient(90deg,#58240782,#31140521 45%,#58240795),url(art/season0.webp) center 65%/cover;box-shadow:inset 0 0 12px #320e05}
+.stove16 svg{height:179px;max-width:100%;vertical-align:bottom}
+.stove16 b,.scope16 b{position:absolute;right:6px;bottom:6px;background:#fff2cf;color:#602612;padding:0 6px;font: bold 18px/1.6 monospace}
+.candy16{fill:var(--syrup);stroke:#5b2918;stroke-width:1.8;transform-origin:50% 0}
+.gloss16{stroke:none}
+#app .craft1{background:#2c2520;--ink:#fee8b6;color:#ffedc8;border-color:#ac8764}
+.craft1 button:not(.cmd){color:#ffedc8}
+.craft1 button:not(.cmd):hover{background:#51362a}
+.scope16{position:relative;display:grid;place-items:center;background-size:220%;aspect-ratio:2.1;box-shadow:0 0 0 4px #080706,inset 0 0 50px #000a;margin:8px;isolation:isolate}
+.scope16:after{content:"";position:absolute;inset:8%;border:1px solid #fffa}
+.scope16 i{font:normal 38px monospace;color:white;text-shadow:0 1px 4px #000}
+.roll16{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:4px;background:#130e0e;border-block:5px dashed #9b8a66;padding:6px 0;min-height:104px}
+.roll16 i{display:block;aspect-ratio:1.65;background-size:220%;margin-bottom:4px}
+#app .craft2{background:#fffdef;--ink:#174c68;border:5px solid;border-image:repeating-linear-gradient(45deg,#9b2d26 0 12px,#fffcde 12px 24px,#244f78 24px 36px,#fffcde 36px 48px) 5}
+.coast16,.rail16{position:relative;overflow:hidden}
+#app .coast16 img,#app .rail16 img{margin:0;padding:0;border:none;width:100%;aspect-ratio:1.51;object-fit:cover}
+#app .coast16 button{position:absolute;transform:translate(-50%,-50%);width:14%;height:22%;padding:0;margin:0;font-size:0;opacity:0;border-radius:50%}
+#app .coast16 button:is(.on,:hover,:focus-visible){opacity:1;outline:2px dashed #fffbe9;outline-offset:-5px;background:#ffc03225;box-shadow:0 0 6px #442a14}
+#app .coast16 b{position:absolute;right:4%;bottom:5%;color:#a12b1b;font: bold 14px/1.1 serif;padding:11px 6px;border:4px double;border-radius:50%;background:#fff6d8dd;transform:rotate(-14deg);pointer-events:none}
+.stamp16{display:grid;grid-template-columns:auto 1fr;align-items:center;text-align:left;margin:6px 0;font:15px serif}
+.board16,.loose16{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:start;text-align:center}
+.board16{background:#553521;padding:8px;box-shadow:inset 0 0 6px #25180b}
+.board16>div{background:#311b0e;color:#ffdf9e}
+.board16 span{display:grid;place-items:center;aspect-ratio:.81}
+#app .board16 button:first-child,.loose16 button{margin:0;width:100%;text-decoration:none;border:3px outset #dab479;background:repeating-linear-gradient(3deg,#d6a360 0 1px,#edbf7d 3px 6px,#e5b373 7px 10px);color:#512b14;line-height:1.1}
+#app .board16 button+button{color:#fff2bb;font-size:14px}
+#app .board16 button+button:hover{background:#713929}
+.board16 svg,.loose16 svg{display:block;width:100%;max-height:97px}
+.loose16{margin-top:7px}
+.railway16{background:#204252;color:#fef7de;padding:11px}
+#app .railway16 button{display:block;margin:auto;color:inherit;border-top:1px dotted;font-family:monospace;letter-spacing:.5px}
+#app .railway16 button:hover{color:#183749}
+.ticket16{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 0}
+.dial16{width:24%;max-width:100px}
+.ticket16 strong,.bank16 strong{font:bold 28px monospace;color:#92271d;display:inline-block}
+.rail16 i{position:absolute;top:65%;left:18%;color:white;font:36px serif;transform:rotate(-18deg);text-shadow:1px 2px 2px #30302b}
+.ledger16>div{border-bottom:1px solid #7b8579;display:flex;justify-content:space-between;padding:8px 14px}
+.ledger16 b{color:#233b5a;letter-spacing:1px}
+.bank16{margin:14px auto;background:#f9f4df;padding:10px 0}
+#app .bank16 button{font:bold 16px monospace;border:3px double #90572c;background:radial-gradient(#f3df9c,#d9a565);color:#662d0f;border-radius:50%;width:44px;height:44px;padding:0;box-shadow:1px 2px #845835;text-decoration:none;margin:6px 2px}
+#app .bank16 button:hover{filter:brightness(1.15)}
+.envoi16{margin:20px 0;text-align:center}
+#app .turnover16{display:grid;align-items:center;text-align:left;width:98%;max-width:660px;margin:12px auto;padding:8px;border:1px solid #b79875;box-shadow:2px 3px 9px #542b172b;background:#fdf0d1;aspect-ratio:1.48;text-decoration:none;color:#293b55}
+#app .turnover16>span{padding:4%}
+.turnover16 span span{display:block;margin-bottom:8px;line-height:1.7}
+.turnover16 span span:first-child{font:bold 19px serif;color:#8f3223}
+.turnover16 span span:last-child{text-align:right}
+#app .turnover16 img{margin:auto;width:100%;max-height:none;border:none}
+@media(max-width:640px){
+ .place16 span{display:none}
+ .proof16{gap:6px;align-items:flex-start}
+ .proof16 p{font-size:14px}
+ .craft16 button{font-size:15px;min-height:44px;padding:4px 6px}
+ .stamp16{grid-template-columns:1fr;font-size:14px;text-align:center}
+ .ticket16 button{padding:3px}
+ .bank16>div{max-width:170px;margin:auto}
+ .craft16 .roll16 button{padding:2px;font-size:13px}
+ #app .board16 button+button{font-size:13px;padding:2px}
+ .stove16 svg{height:150px}
+ .craft16 .tools16{gap:0}
+}
+.candy16{fill:url(#fruit16)}.drop16{opacity:0}.scope16{touch-action:pan-y;cursor:grab;background-repeat:no-repeat;background-color:#160d08}.scope16:active{cursor:grabbing}
+.slip16{display:grid;grid-template-columns:auto auto;align-items:center;gap:4px 8px;background:#fdf5dc repeating-linear-gradient(transparent 0 27px,#82632d13 27px 28px);border-block:1px dashed #93754d;padding:9px 12px;margin:10px 0;font-family:serif;color:#48361e}
+.slip16 small{color:#81543a;letter-spacing:1px}.slip16 b{justify-self:end;border:3px double currentColor;color:#a53926;transform:rotate(-4deg);padding:2px 9px;font-weight:500;font-size:17px;min-height:33px}
+.slip16 .tools16{grid-column:1/-1;justify-content:flex-start}
+.slip16 .tools16 button{min-height:42px;min-width:0;color:#36465c}
+#app .slip16 .marked{color:#912e1c;background:#e7dac0}
+.scrap16{display:flex;align-items:center;gap:18px;margin:16px 0;padding:12px 0;border-block:1px dotted}
+#app .scrap16 img{width:43%;aspect-ratio:1.51;object-fit:cover;transform:rotate(-1deg);margin:0;padding:3px;border:1px solid #ccba91;background:#fff6e1;box-shadow:1px 2px 4px #27200b30}
+.scrap16 figcaption{flex:1;line-height:1.8;text-align:left;font-size:15px}
+.fold16{text-align:right}
+@media(max-width:580px){.slip16{padding:6px;gap:4px;font-size:14px}.slip16 b{font-size:14px;padding:4px}.slip16 button{font-size:14px;padding:4px!important}.scrap16{gap:9px}.scrap16 figcaption{font-size:14px}.slip16 .tools16{justify-content:space-around}}

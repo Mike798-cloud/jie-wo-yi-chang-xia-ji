@@ -1,0 +1,96 @@
+/* 夏祭散场后的两张笺。收款码和主页码始终使用原图，纹样只印在纸边。 */
+#pop .link27,#app .end17 .more27,#pop .more27{
+ display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:5px 9px;
+ vertical-align:middle;text-decoration:none;white-space:nowrap;color:#863520;font:600 15px/1.6 var(--mincho23)
+}
+#pop .link27 .mark23,.summer27 .mark23{width:27px;height:27px}
+#pop .restart23{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 6px}
+#pop .extras27{display:flex;align-items:center;flex-wrap:wrap}
+#pop .more27 .cut26,#app .end17 .more27 .cut26,.summer27 .cut26{width:27px;height:27px;vertical-align:middle;color:#9d3927;margin:0 4px 0 0}
+#app .end17 .more27{margin-top:8px;padding-inline:24px;background:var(--press23),#f1d59a;clip-path:polygon(0 12%,8% 6%,45% 7%,92% 1%,100% 8%,98% 54%,100% 89%,81% 96%,4% 99%,1% 92%,2% 65%)}
+#pop :is(.link27,.more27):is(:hover,:focus-visible),#app .end17 .more27:is(:hover,:focus-visible){background-color:#f0bd78;color:#552614;text-decoration:underline}
+html:has(dialog.summer27[open]){overflow:hidden}
+dialog.summer27{
+ --edge27:clamp(20px,4vw,34px);--rust27:#8e3020;--indigo27:#1b3b53;
+ padding:0;width:min(94vw,658px);max-width:none;max-height:92vh;max-height:92dvh;
+ border:4px double #846539;outline:1px solid #f9e9bf;outline-offset:-4px;
+ background:var(--press23),linear-gradient(102deg,#f6e5bf,#fffae9 13%,#fff9e6 81%,#f2e1ba);
+ color:#352f29;box-shadow:0 4px 0 #a48251,0 6px 0 #e1c899,0 15px 52px #03132d88;
+ font:16px/1.78 var(--mincho23);scrollbar-width:thin;scrollbar-color:#aa8561 #f3e5c6;
+ overscroll-behavior:contain;text-align:left;isolation:isolate;overflow-x:hidden
+}
+dialog.summer27::backdrop{background:#071b33ac}
+body:has(#pop[open],#letter27[open]) #slip27::backdrop,body:has(#pop[open]) #letter27::backdrop{background:#071b337c}
+.summer27 .rim27{height:0;position:relative;z-index:3}
+.summer27 button.close27{
+ position:absolute;right:13px;top:0;width:44px;height:51px;padding:0 0 7px;color:#fff4d1;text-decoration:none;
+ font:26px/1 Georgia,serif;background:linear-gradient(90deg,#74251e 0 7%,#ba5842 8% 10%,#9f3226 11% 90%,#ba5842 91% 93%,#74251e 94%);
+ clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)
+}
+.summer27 button.close27:is(:hover,:focus-visible){background:#243f55}
+.summer27 .head27{
+ --pic27:url(art/season0.webp);position:relative;display:flex;flex-direction:column;justify-content:center;
+ min-height:132px;padding:21px var(--edge27);border-bottom:4px double #9d7343;
+ background:var(--press23),linear-gradient(90deg,#faedcd 4%,#fff4d9 37%,#ffefcde6 44%,#ffebbf00 65%),var(--pic27) right center/64% auto no-repeat;
+}
+#letter27 .head27{--pic27:url(art/life0.webp)}
+.summer27 .head27 small{font:bold 14px/1.6 Georgia,var(--mincho23);letter-spacing:.09em;color:var(--rust27)}
+.summer27 .head27 h2{border:0;outline:none;background:none;margin:6px 0 0;padding:0;letter-spacing:.05em;color:var(--indigo27);font:700 clamp(23px,4.3vw,30px)/1.5 var(--mincho23);text-shadow:0 1px 2px #fffbe7}
+.summer27 p{margin:0 0 .67em;white-space:normal;text-wrap:pretty}
+.summer27 a{color:#20496a;text-underline-offset:4px;overflow-wrap:anywhere}
+.summer27 .gift27,.summer27 .author27{display:grid;align-items:center;grid-template-columns:185px minmax(0,1fr);gap:25px;padding:23px var(--edge27) 16px}
+.summer27 .copy27 strong{color:var(--rust27);white-space:nowrap}
+.summer27 .copy27 small{display:block;color:#70513b;font:14px/1.65 var(--mincho23);padding-top:10px;border-top:1px dashed #bb9467}
+.summer27 .code27{display:block;text-align:center;font:14px/1.5 var(--mincho23);color:#68482d;text-decoration:none}
+.summer27 .code27 img{
+ width:100%;height:auto;margin:0 auto 8px;background:white;box-shadow:0 0 0 1px #bd9862,0 0 0 4px #fff7e1,0 0 0 5px #bd9862,2px 6px 10px #68351b30;
+ filter:none;mix-blend-mode:normal
+}
+.summer27 .code27:hover span{text-decoration:underline}
+.summer27 .feet27{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:5px 20px;margin:0 var(--edge27);padding:15px 0 18px;border-top:3px double #bea074}
+.summer27 .feet27 button{min-height:46px;display:inline-flex;gap:5px;align-items:center;justify-content:center;color:#66341e;text-decoration:none;font:600 16px/1.5 var(--mincho23)}
+.summer27 .feet27 button:hover{color:#a33525}
+.summer27 .feet27 .main27{background:var(--press23),var(--indigo27);position:relative;min-width:140px;color:#fff6d9;padding:9px 22px;clip-path:polygon(1% 7%,12% 4%,52% 6%,96% 0,100% 8%,98% 64%,100% 93%,89% 99%,2% 96%,0 83%,2% 51%)}
+.summer27 .main27::after{content:"";position:absolute;inset:5px 7px;border-block:1px solid #f4d6a57d}
+.summer27 .feet27 .main27:is(:hover,:focus-visible){background-color:#903523;color:#fff8dc}
+.summer27 :is(a,button):focus-visible{outline:2px dashed #983521;outline-offset:2px}
+.summer27 .thanks27{padding:28px var(--edge27) 15px;text-align:center}
+.summer27 .thanks27 .mark23{width:62px;height:62px;margin-bottom:8px}
+.summer27 .prose27{padding:20px var(--edge27) 14px;font:17px/1.88 var(--mincho23);letter-spacing:.018em}
+.summer27 .sign27{display:flex;justify-content:flex-end;align-items:center;gap:5px;color:#704323;font-size:15px}
+.summer27 .sign27 b{font:italic bold 19px Georgia,serif;color:var(--rust27);white-space:nowrap}
+.summer27 .author27{grid-template-columns:106px minmax(0,1fr);gap:22px;margin:0 var(--edge27);padding:18px 6px 13px;border-top:1px dashed #ae8b61;font-size:15px}
+.summer27 .author27 h3{font:700 18px/1.5 var(--mincho23);color:var(--indigo27);border:0;background:none;padding:0;margin:0 0 4px}
+.summer27 .author27 p{margin-bottom:3px}
+.summer27 .author27 a:not(.code27){display:inline-flex;align-items:center;gap:4px;min-height:44px}
+@media(max-width:560px){
+ dialog.summer27{--edge27:17px;max-height:94dvh}
+ .summer27 .head27{min-height:106px;padding-block:14px;background:var(--press23),linear-gradient(90deg,#faedcd 5%,#fff4d9 42%,#ffefcdd9 52%,#ffebbf00 73%),var(--pic27) right center/58% 100% no-repeat}
+ .summer27 .head27 small,.summer27 .head27 h2{width:fit-content;max-width:calc(100% - 32px);text-shadow:0 0 5px #fff7d7,0 0 8px #fff7d7}
+ .summer27 .head27 small{font-size:12px}
+ .summer27 .head27 h2{font-size:clamp(21px,5.8vw,25px)}
+ .summer27 button.close27{right:6px}
+ .summer27 .gift27{display:flex;flex-direction:column-reverse;gap:17px;padding:15px var(--edge27) 11px}
+ .summer27 .gift27 .code27{width:min(44vw,166px)}
+ #pop .restart23:has(.more27){justify-content:center;gap:0}
+ #pop .restart23:has(.more27) :is(.more27,.link27){padding-inline:4px;gap:1px}
+ .summer27 .copy27,.summer27 .prose27{font-size:16px;line-height:1.73}
+ .summer27 .copy27 p{margin-bottom:.42em}
+ .summer27 .feet27{gap:4px 10px;padding:10px 0}
+ .summer27 .feet27 .main27{min-width:117px}
+ .summer27 .feet27 button{font-size:15px}
+ .summer27 .author27{grid-template-columns:86px minmax(0,1fr);gap:15px;padding-inline:1px}
+ .summer27 .author27 a:not(.code27){display:block;min-height:44px;line-height:1.55}
+ .summer27 .sign27{font-size:13px;flex-wrap:wrap}
+ .summer27 .sign27 b{font-size:17px}
+}
+@media(max-width:370px){
+ .summer27 .author27{display:flex;flex-direction:column-reverse;gap:9px}
+ .summer27 .head27 h2{font-size:20px}
+ .summer27 .head27{background-size:auto,4px 5px,auto,64% 100%;background-position:0 0,0 0,0 0,right center}
+ .summer27 .author27 .code27{width:106px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .summer27[open]{animation:open27 .24s cubic-bezier(.22,.62,.25,1) both}
+ @keyframes open27{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+}

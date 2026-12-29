@@ -1,0 +1,144 @@
+/* 画样与印刷纸 */
+.fan18,.scrap18{display:flex;align-items:center;justify-content:flex-start;gap:14px;margin:12px auto;padding:10px 15px;border-block:1px solid #c9aa7a;background:repeating-linear-gradient(88deg,#faf1d7 0 4px,#f8eed3 4px 6px);font:16px/1.65 KaiTi,STKaiti,serif;color:#433b33;overflow-wrap:anywhere;text-align:left}
+.fan18 svg,.scrap18 svg{width:clamp(74px,23%,140px);flex:none;filter:drop-shadow(2px 4px 1px #67462034);transform:rotate(-8deg)}
+.fan18 p{margin:5px 0}
+.fan18 small,.reply18 small{color:#813a29}
+.fan18 button,.thread18 button,.neighbours18 button,#app .lesson18 button,#app .pencil18 button,#app .fan18 button,#app .join18 button{font-size:16px;color:#293f76;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:4px 7px}
+.fan18.read18 svg{transform:rotate(7deg)}
+.scrap18 svg{width:155px;max-width:53%;margin-right:-20%;transform:rotate(-5deg);align-self:center}
+.scrap18.right18 svg{transform:translateX(-50%) rotate(3deg)}
+.scrap18 i{font-size:15px;line-height:1.7}
+.pencil18,.reply18,.thread18,.neighbours18,.log18{margin:15px 0;padding:10px;border-block:1px dotted #937957;font:16px/1.75 serif;text-align:left;overflow-wrap:anywhere}
+.pencil18,.reply18,.thread18{color:#653925;background:#fff7e1}
+.thread18{padding:3px 6px}
+.thread18 button{max-width:90%;line-height:1.5}
+.log18{font-size:15px}
+body.photo .log18{color:#d4c59f;border-color:#605346;letter-spacing:.4px}
+.lesson18{padding:10px min(3%,18px) 14px;margin:10px 0;color:#563f29;background:#f7eccd;border-block:3px double #996442;text-align:center}
+.lesson18 .rain17{margin:0 auto 12px}
+.lesson18>p{margin:.4em 0 .2em}
+.join18{padding:9% 5px 6px;text-align:center;border:1px solid #cfae92;background:repeating-linear-gradient(6deg,#eed2ac 0 2px,#edd0aa 3px 5px);color:#552c25}
+.seam18,.aligned18{position:relative;width:min(100%,425px);aspect-ratio:290/161;margin:6px auto 10%;touch-action:none;user-select:none;cursor:ns-resize}
+.aligned18{margin:8px auto;touch-action:auto;cursor:auto}
+.seam18 svg,.aligned18 svg{position:absolute;inset:0;width:100%;filter:drop-shadow(2px 3px 2px #49311d42)}
+.seam18 svg+svg{transform:translate(1.2%,var(--seam,16%))}
+.seam18.together18 svg+svg{transform:translate(0,0)}
+.aligned18:after{content:'';position:absolute;left:44%;top:-1%;width:11%;height:102%;background:#fff7d23b;border-inline:1px solid #fff1b777;transform:rotate(-3deg)}
+#app .join18 button{margin:2px;color:#663727;background:#fff6de;border:1px solid #795239;text-decoration:none}
+#seam18{min-height:1.8em}
+body[data-sheet=pairing] .entry+button{min-height:44px}
+.tail18{margin:auto;text-align:center}
+/* 灯架在画幅内，以灯面为触点 */
+.album .scenery:has(.map18) .stage.map18{width:min(100%,120vh);margin:auto;aspect-ratio:16/9;max-width:100%;isolation:isolate}
+.map18>img{width:100%;height:100%}
+.album .scenery:has(.map18)+.fitToggle{display:none}
+#app .map18 .marker18{--red:#a32e1b;position:absolute;z-index:5;transform:translate(-50%,-50%);margin:0;min-width:46px;height:auto;min-height:46px;padding:0 2px;background:none;color:#fff2c8;font:700 15px/1.35 serif;text-decoration:none;border:0;display:grid;justify-items:center;align-content:center;touch-action:manipulation}
+.marker18 span{position:relative;display:grid;place-items:center;width:34px;height:40px;font:700 20px/1 serif;border-radius:42% 42% 44% 44%;border:1px solid #5f2517;box-shadow:0 1px 3px #382007,0 0 10px #ffe8a8c9,inset 0 0 6px #641308;background:repeating-linear-gradient(transparent 0 4px,#9d4c260f 4px 5px),radial-gradient(#fff3ba,#ffd183 54%,#bc6034);color:#3e1b18;transform-origin:50% -5%;text-shadow:0 1px #ffd893}
+.marker18 span:before,.marker18 span:after{content:'';position:absolute;top:-3px;left:25%;width:50%;height:4px;background:#381e1d;border-radius:1px}
+.marker18 span:after{top:auto;bottom:-3px}
+.marker18 em{margin-top:4px;padding:1px 6px 2px;letter-spacing:.12em;background:#171e32eb;border-block:1px solid #dcc395;box-shadow:1px 1px 3px #101423;font:14px/1.3 serif;white-space:nowrap}
+.marker18.spent18 span{background:#ffecc4;color:#754331;box-shadow:0 1px 3px #302118}
+.marker18.spent18 em{background:#583126}
+.marker18.raised18 span,.marker18:is(:hover,:focus-visible) span{background:radial-gradient(#e86d38,#a52e17);color:#fff4cb;text-shadow:0 1px #681701}
+.marker18:focus-visible{outline:2px solid #fff8bb}
+.market18,.lens18,.meet18{text-align:center;overflow-wrap:anywhere}
+.market18 details,.lens18 p,.meet18 p{margin:4px auto}
+.market18 summary{display:inline-block;cursor:pointer;color:#efdcb5;padding:6px 12px;text-decoration:underline;text-underline-offset:4px}
+.market18 button,.lens18 button,.meet18 button{margin:3px}
+.shutter18,.greet18{aspect-ratio:16/9}
+.shutter18 img,.greet18 img{height:100%;width:100%}
+.glass18{position:absolute;inset:5%;pointer-events:none;color:#ffdf9a;text-shadow:1px 1px 2px black;border:1px solid #fff6ca75;box-shadow:0 0 0 100px #060e194a;padding:2%;font:15px monospace;text-align:right}
+.glass18:after{content:'';position:absolute;left:42%;top:42%;width:16%;height:16%;border-inline:2px solid #fffbd6b8}
+#app .take18{border:1px solid #f1cc8a;background:#712d21;color:#fff4cf;padding:7px 16px}
+.contact18{margin:16px auto 20px;text-align:center}
+#app .contact18 button{display:block;margin:auto;width:min(100%,390px);padding:8px 8px 10px;box-shadow:1px 4px 8px #4f311d3b;background:#fffcf0;color:#483126;text-decoration:none;transform:rotate(-1.4deg);font:16px/1.6 KaiTi,serif}
+.contact18 span{display:block;margin-top:6px}
+#app .contact18 img{width:100%;display:block;margin:0}
+@media(prefers-reduced-motion:no-preference){
+ .read18 .ink18{stroke-dasharray:160;animation:write18 1.6s ease-in-out both}
+ .map18 .marker18 span{animation:swing18 4.9s ease-in-out var(--swing) infinite}
+ .aligned18:after{animation:seal18 .52s ease-out both;transform-origin:top}
+ .contact18 button:hover{transform:rotate(0)!important;transition:transform .3s ease}
+}
+@keyframes swing18{0%,100%{transform:rotate(-3deg)}33%{transform:rotate(4deg)}62%{transform:rotate(-1deg)}79%{transform:rotate(1deg)}}
+@keyframes write18{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+@keyframes seal18{from{transform:rotate(-3deg) scaleY(0)}to{transform:rotate(-3deg) scaleY(1)}}
+@media(max-width:650px){
+ .fan18,.scrap18{gap:7px;padding:8px;font-size:15px}
+ .fan18 svg{width:23%}
+ .fan18 small{font-size:13px}
+ .marker18 em{font-size:12px;letter-spacing:0;padding-inline:3px}
+ .marker18 span{width:25px;height:29px;font-size:16px}
+ #app .map18 .marker18{min-width:44px;padding:0}
+ .album .scenery:has(.map18) .stage.map18{width:100%;aspect-ratio:1.28}
+ .album .scenery .map18>img{object-fit:cover;height:100%;object-position:48% 55%}
+ #app .contact18 button{font-size:15px}
+ .market18 summary{min-height:44px}
+ .lesson18 .rain17{padding:6px}
+}
+@media(max-height:490px) and (orientation:landscape){
+ .album .scenery:has(.map18) .stage.map18{width:min(100%,125vh);aspect-ratio:1.78}
+ .marker18 span{width:24px;height:27px;font-size:15px}
+ .marker18 em{font-size:12px}
+}
+/* 灯面只留一列字，支架与须穗落在触点以内 */
+#app .marker18 span{writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;letter-spacing:1px;white-space:nowrap;width:36px;height:72px;font:700 16px/1 serif;border-radius:44%/22%;border-color:#672d1a;background:repeating-linear-gradient(transparent 0 4px,#9d4c261b 4px 5px),radial-gradient(#fff3ba,#ffdf9e 57%,#d77537);text-shadow:none}
+#app .marker18.spent18 span{background:repeating-linear-gradient(transparent 0 4px,#45412622 4px 5px),radial-gradient(#efe8c9,#ddc695 58%,#a47953);color:#4d392a}
+#app .marker18.raised18 span,#app .marker18:is(:hover,:focus-visible) span{color:#fffbe3;background:repeating-linear-gradient(transparent 0 4px,#6b231f22 4px 5px),radial-gradient(#c74222,#a72716);text-shadow:1px 1px #601307}
+.marker18 span:after{box-shadow:0 3px #c88944}
+.album:is([data-sheet=night],[data-sheet=fire],[data-sheet=camera2],[data-sheet=mask],[data-sheet=stall],[data-sheet=steps],[data-sheet=bridge],[data-sheet=ema]){
+ background:#101a31;
+ --indigo18:radial-gradient(ellipse 80% 125% at top,#233e61,#121c35);
+}
+.album:is([data-sheet=night],[data-sheet=fire],[data-sheet=camera2],[data-sheet=mask],[data-sheet=stall],[data-sheet=steps],[data-sheet=bridge],[data-sheet=ema]) #app{
+ position:relative;isolation:isolate;min-height:calc(100svh - 44px);background:var(--indigo18);overflow:clip;
+}
+.album:is([data-sheet=night],[data-sheet=fire],[data-sheet=camera2],[data-sheet=mask],[data-sheet=stall],[data-sheet=steps],[data-sheet=bridge],[data-sheet=ema]) #app:after{
+ content:"";position:absolute;pointer-events:none;inset:auto 0 0;height:clamp(115px,27svh,295px);z-index:-1;opacity:.5;mask-image:linear-gradient(transparent,#000);background:
+ radial-gradient(ellipse at 50% 100%,transparent 24%,#748ea555 25% 28%,transparent 29% 39%,#708ba455 40% 43%,transparent 44% 54%,#708ba455 55% 58%,transparent 59% 70%,#708ba455 71% 74%,#142842 75% 78%,transparent 79%) 0 0/58px 30px,
+ radial-gradient(ellipse at 50% 100%,transparent 24%,#748ea555 25% 28%,transparent 29% 39%,#708ba455 40% 43%,transparent 44% 54%,#708ba455 55% 58%,transparent 59% 70%,#708ba455 71% 74%,transparent 75%) 29px 15px/58px 30px}
+.album #app .talk{background:linear-gradient(180deg,#233758aa,transparent);text-wrap:pretty}
+.album #app :is(.lens18,.market18,.meet18,.hush17){padding:clamp(14px,3vh,33px) 5% 18px;line-height:1.9}
+.album #app .market18 details:not([open]){display:inline-block}
+.album #app .market18 summary{padding:7px 12px}
+.album #app .hush17{text-align:center}
+.album #app .hush17 .words13{text-align:center}
+.help18{border-bottom:1px dashed #946547;margin-bottom:1em}
+#app .aligned18,.lesson18,.margin16{scroll-margin-top:80px}
+#app .entry+.cmd{min-height:44px}
+@media(min-height:600px) and (min-width:701px){
+ .album #app .scenery .stage:is(.greet18,.shutter18,[data-part]){width:min(100%,124vh)}
+}
+@media(max-width:700px){
+ #app .marker18 span{font-size:14px;width:28px;height:56px}
+ .album .scenery:has(.map18) .stage.map18{aspect-ratio:1.14}
+ .album #app :is(.lens18,.market18,.meet18,.hush17){font-size:17px;line-height:1.85}
+ .album #app .market18>div:first-child{margin:0 auto 13px;text-align:left;max-width:24em}
+ .album #app .market18 button,.album #app .market18 summary{font-size:16px}
+}
+@media(max-width:360px),(max-height:480px){
+ #app .marker18 span{font-size:13px;width:26px;height:50px}
+}
+@media(max-width:700px) and (orientation:portrait){
+ .album .scenery:not(.compact) .stage:is(.greet18,.shutter18,[data-part]){width:min(106svh,246vw)}
+}
+@media(prefers-reduced-motion:reduce){.marker18 span,.lesson18 *,.fan18 *{animation:none!important;transition:none!important}}
+/* 平板竖屏在保留河岸两侧细节的同时，给人物更多高度。 */
+@media(min-width:701px) and (max-width:1150px) and (orientation:portrait){
+ .album #app .scenery .stage:is(.map18,.greet18,.shutter18,[data-part]){aspect-ratio:1.24;width:100%;max-height:67svh}
+ .album #app .scenery .stage:is(.map18,.greet18,.shutter18,[data-part])>img{aspect-ratio:auto;width:100%;height:100%;max-height:none;object-fit:cover}
+ .album #app .scenery .stage[data-fan]>img{object-position:18% 50%}
+ .album #app .talk{font-size:20px}
+ .album #app .talk button{font-size:18px}
+ .album #app .marker18 span{height:79px;width:40px;font-size:18px}
+}
+@media(max-width:700px) and (orientation:portrait){
+ .album #app .scenery:not(.compact) .stage:is(.greet18,.shutter18,[data-part])>img{object-fit:cover;object-position:center}
+ .album #app .scenery:not(.compact) .stage:is(.greet18,.shutter18,[data-part]){width:min(98svh,238vw)}
+}
+#app .market18 button:hover,#app .lens18 button:not(.take18):hover,#app .meet18 button:hover{background:#21304b;color:#fff5ce;outline:1px dotted #edc889}
+#app .marker18:active span{filter:brightness(1.15)}
+#app .thread18{overflow-wrap:anywhere}
+#app .thread18 button{text-align:left}
+.album #app .talk button:focus-visible{outline:2px solid #ffe6a3}
+

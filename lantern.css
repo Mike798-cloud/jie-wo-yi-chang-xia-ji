@@ -1,0 +1,80 @@
+/* 夜市的灯与最后一场花火 */
+#app .stage canvas.sea19,#app .bench15 canvas.sea19,#expose19 canvas.sea19{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;display:block;z-index:0;aspect-ratio:auto;background:none}
+.stage.gpu19>canvas:not(.sea19){z-index:1}
+#app .bench15.gpu19 .page19{z-index:3}
+#app .stage.show19,#app .stage.quiet19{aspect-ratio:16/9;isolation:isolate;max-height:none}
+#app .stage.show19>img,#app .stage.quiet19>img{width:100%;height:100%;object-fit:cover;display:block;max-height:none}
+#app .show19:not(.gpu19):after{position:absolute;inset:0;content:"";pointer-events:none;background:#ed9b61;mix-blend-mode:screen;opacity:var(--fire,0)}
+#app .quiet19 .person19{position:absolute;z-index:2;bottom:-.5%;height:95%;width:auto;left:50%;transform:translateX(-50%);pointer-events:none;aspect-ratio:622/614}
+#app .quiet19 .person19 img{width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain;display:block}
+#app :is(.skyTalk19,.soft19){text-align:center;line-height:1.9;min-height:140px}
+#app :is(.skyTalk19,.soft19) p{max-width:36em;margin:6px auto 13px;line-height:1.85;text-wrap:pretty}
+#app :is(.skyTalk19,.soft19) button{min-height:44px;padding:6px 14px;margin:1px 3px;color:#ffe8b7}
+#app :is(.skyTalk19,.soft19) button:hover{background:#18253e}
+#app :is(.skyTalk19,.soft19) button.cmd{color:#ffe6b8;background:#6c2920}
+#app .scenery:has(.show19),#app .scenery:has(.quiet19){overflow:hidden}
+#app .scenery:has(.show19)+.fitToggle,#app .scenery:has(.quiet19)+.fitToggle{display:none}
+.album #app .scenery .stage:is(.show19,.quiet19){width:min(100%,131vh);margin:auto}
+#expose19{position:relative;touch-action:none;padding:0;isolation:isolate;background:#d3bf9c}
+#expose19>img{width:100%;height:auto;max-height:none;display:block}
+#expose19.gpu19>img{visibility:hidden}
+.interval19,.pattern19,.leaf19{background:#fff7dc repeating-linear-gradient(175deg,#a48e5b0a 0 2px,transparent 2px 4px);color:#493825;border-block:1px solid #c5a771;text-align:left;padding:12px 16px;margin:12px 0;font:17px/1.8 KaiTi,serif;overflow-wrap:anywhere}
+.pattern19>span,.interval19>b{color:#992e1e;letter-spacing:.06em;border-bottom:1px solid #b65443}
+.interval19 p,.pattern19 p{margin:.6em 0}
+.erase19{font-size:15px;color:#74634c}
+#app :is(.interval19,.pattern19,.leaf19) button{min-height:44px;color:#284878;font-size:16px;text-decoration:underline;text-underline-offset:4px;padding:6px 10px}
+#app .pattern19+.cmd{margin:5px 0 15px}
+.thanks19 img{aspect-ratio:2.4;object-fit:cover}
+.thanks19 h2{letter-spacing:2px}
+.return19{border-block:3px double currentColor;padding:10px 0;margin:8px auto 20px;text-align:left;line-height:1.8}
+.return19>div{display:flex;align-items:center;gap:16px}
+#app .return19>div img{display:block;width:49%;margin:.5em 0;max-height:none}
+.return19 small{font-size:15px;letter-spacing:1px}
+.return19 details{border-top:1px dotted currentColor}
+.return19 p{margin:.4em auto;overflow-wrap:anywhere}
+.return19 summary{text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px;padding:8px 0}
+#app .return19 details img{width:80%;padding:6px;background:#f7edce;margin:12px auto 20px;transform:rotate(-1deg)}
+.site1{color:#e6cdab;font-family:monospace}
+.site2{border-color:#42765a}
+.site3{border-color:#8f89c4}
+.site4,.site5{border-block:1px dashed currentColor}
+.morningLinks19{border-block:1px dotted #675536;margin:16px auto;text-align:center}
+@media(max-width:700px){
+ #app .return19>div{display:block}
+ #app .return19>div img{width:100%}
+ #app :is(.skyTalk19,.soft19){padding:16px 14px 10px}
+ .interval19,.pattern19,.leaf19{padding:9px 11px;font-size:16px}
+}
+@media(orientation:portrait){
+ .album #app .scenery .stage.quiet19{width:100%;aspect-ratio:1.12}
+ .album #app .scenery .stage.quiet19>img,.album #app .scenery .stage.quiet19 canvas.sea19{width:159%;margin-left:-29.5%;max-width:none}
+ .album #app .scenery .stage.show19{width:100%;aspect-ratio:16/9}
+ .album #app .scenery:has(.show19){padding-top:clamp(0px,5svh,60px);background:linear-gradient(#0c182d,#183053)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .interval19 .erase19{animation:scribble19 1.1s ease-out both}
+ @keyframes scribble19{from{opacity:.1}to{opacity:1}}
+}
+.slip19 summary{cursor:pointer;padding:10px 0;margin:6px auto;color:#753927;text-decoration:underline}
+#app .playbill19{margin:13px auto 24px;border-block:3px double #aa925c;color:#ead8af;width:min(94%,570px);text-align:center;padding:10px 0;letter-spacing:.09em;font:16px/1.7 "Yu Mincho",STSong,serif}
+#app .playbill19 div{display:flex;justify-content:center;margin:4px 0}
+#app .playbill19 button{background:none;border:0;border-radius:0;box-shadow:none;color:#d5c5ac;min-height:44px;padding:4px 0;width:32%;font:inherit;line-height:1.45;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+#app .playbill19 button+button{border-left:1px dotted #baa17080}
+#app .playbill19 button[aria-pressed=true],#app .playbill19 button:hover{color:#ffad79}
+.playbill19 svg{width:36px;height:auto}
+#app .playbill19 p,#app .playbill19 small{font-size:14px;margin:0;letter-spacing:.13em;color:inherit;overflow-wrap:anywhere}
+@media(orientation:portrait){
+ .album #app .scenery .stage.quiet19{aspect-ratio:1/1.26}
+ .album #app .scenery .stage.quiet19>img,.album #app .scenery .stage.quiet19 canvas.sea19{width:224%;margin-left:-62%;max-width:none}
+ #app .quiet19 .person19{height:auto;width:min(117%,108vh)}
+ #app .playbill19{width:90%;margin:clamp(10px,4svh,42px) auto 22px;padding:15px 0}
+ #app .playbill19 button{flex-direction:column;padding:6px 0}
+ .playbill19 svg{width:clamp(47px,14vw,75px)}
+ #app .playbill19 div{margin:12px 0}
+ #app .playbill19 small,#app .playbill19 p{letter-spacing:.07em}
+}
+#app .snap19{margin:10px auto;padding:6px;background:#fffbec;max-width:595px;box-shadow:0 1px 5px #4534164a}
+#app .snap19 div{position:relative}
+#app .snap19 div img,#app .snap19 canvas{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;max-height:none;padding:0;margin:0;transform:none}
+#app .snap19 canvas{position:absolute;inset:0;pointer-events:none}
+#app .snap19 figcaption{font:14px/1.7 serif;color:#64472e;text-align:right;padding:4px;overflow-wrap:anywhere}

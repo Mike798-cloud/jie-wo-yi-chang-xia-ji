@@ -1,0 +1,197 @@
+/* 月见川町　小栏 */
+#app .town>.grid>.special25,#app .town>.grid .index25,#app .mailgrid .lettershelf,#app .side17{
+ font:15px/1.55 var(--mincho23);color:#293d57;min-width:0
+}
+#app .town>.grid>.special25{padding:12px 10px 18px;background:linear-gradient(90deg,#dfd8c149,transparent 10px),#fffdf5}
+#app .special25 :is(.folio25,.forum25,.access25){min-width:0;width:100%;padding:0;font-size:inherit}
+#app .special25 h2,#app .index25 h3,#app .side17 b{
+ display:flex;align-items:center;justify-content:center;gap:.42em;letter-spacing:.13em;
+ font:700 16px/1.55 var(--mincho23);color:#274262;margin:0 0 9px;padding:0;background:none;border:none
+}
+#app .special25 h2:before,#app .special25 h2:after,#app .index25 h3:before,#app .index25 h3:after,#app .side17 b:before,#app .side17 b:after{
+ content:"";flex:1;height:5px;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat;opacity:.65;border-bottom:1px dotted currentColor
+}
+#app .special25 .folio25 .crop{display:block;width:100%;margin:0;box-shadow:0 0 0 1px #a58755,1px 2px 3px #33210733}
+#app .special25 .caption25{
+ display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;width:100%;
+ font:600 15px/1.55 var(--mincho23);padding:4px 0;text-decoration:none;color:#273d61
+}
+#app .special25 .caption25 span{border-inline:1px solid #b6775b;font:13px/1.1 var(--mincho23);padding-inline:4px;color:#953924}
+#app .special25 .forum25{margin:9px 0 12px}
+#app .special25 .posting25{
+ display:block;width:100%;padding:0 0 12px;position:relative;isolation:isolate;text-align:left;text-decoration:none;
+ color:#142d53;background:var(--press23),linear-gradient(110deg,#fff9e9,#f8eacc);
+ border:0;border-bottom:3px double #a07847;box-shadow:inset 0 0 0 1px #b39f7477;font:15px/1.5 var(--mincho23)
+}
+#app .posting25 .lead25{
+ position:relative;isolation:isolate;display:flex;align-items:center;gap:6px;justify-content:center;
+ padding:5px;color:#fff3d0;background:#1d4261;text-shadow:0 1px 2px #0c1f35;letter-spacing:.1em;
+ font:600 16px/1.55 var(--mincho23);border-bottom:2px solid #d1a769
+}
+#app .posting25 .lead25:before{position:absolute;content:"";inset:0;z-index:-1;background:url(art/tide25.svg) center bottom;opacity:.26;mask:linear-gradient(90deg,#000,transparent 43% 57%,#000)}
+#app .posting25 .scene25{
+ display:block;width:100%;height:clamp(50px,5.8vw,76px);background:url(art/season0.webp) center 46%/cover;
+ mask:linear-gradient(#000 88%,transparent);transition:filter .22s
+}
+#app .posting25[data-do="after"] .scene25{background-image:url(art/dawn.webp)}
+#app .posting25 .author25{display:flex;align-items:center;gap:6px;padding:5px 9px 3px;color:#643525;font-size:14px}
+#app .posting25 .author25>span{background:var(--grain24),#9c3622;color:#fff9df;padding:1px 4px 2px;transform:rotate(-3deg);font:12px/1.2 var(--mincho23);border-radius:4px 2px 3px 2px;box-shadow:inset 0 0 0 1px #833626}
+#app .posting25 time{margin-left:auto;color:#7a573e;font:italic 13px/1.4 Georgia,serif}
+#app .posting25 .subject25{
+ display:block;padding:3px 10px 0;color:#1f3c5a;line-height:1.55;letter-spacing:.035em;
+ font-weight:600;font-size:clamp(15px,1.34vw,17px);text-wrap:balance;line-break:strict
+}
+#app .posting25 .subject25:after{content:'';display:inline-block;vertical-align:.04em;margin-left:.1em;width:.46em;height:.46em;border-top:1.5px solid #992d1c;border-right:1.5px solid #992d1c;transform:rotate(45deg);transition:translate .18s}
+#app .posting25:is(:hover,:focus-visible) .scene25{filter:saturate(1.12) brightness(1.075)}
+#app .posting25:is(:hover,:focus-visible) .subject25{color:#93361f}
+#app .posting25:is(:hover,:focus-visible) .subject25:after{translate:2px 0}
+#app .access25{text-align:center}
+body #app .town>.grid>aside .access25 button.cmd{font-size:15px;margin:0 auto 5px;--side24:30px}
+#app :is(.access25,.lettershelf,.index25) button:not(.cmd){
+ font:15px/1.5 var(--mincho23);display:flex;align-items:center;text-align:left;gap:6px;
+ width:100%;padding:5px 3px;min-height:44px;text-decoration:none!important;color:#203f59;
+ border:0;border-bottom:1px dotted #957f5e99;background:none;position:relative
+}
+#app :is(.access25,.lettershelf) button .mark23{width:27px;transition:transform .17s}
+#app :is(.access25,.lettershelf) button:not(.cmd,.ripple17):after{
+ content:"";display:block;flex:none;margin-left:auto;margin-right:4px;width:6px;height:6px;
+ border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg);opacity:.72;transition:translate .18s
+}
+#app :is(.access25,.lettershelf,.index25) button:not(.cmd):is(:hover,:focus-visible),#app .special25 .caption25:is(:hover,:focus-visible){
+ background:linear-gradient(165deg,transparent 10%,#d9ac473d 65%,transparent 94%);color:#8d3424
+}
+#app :is(.lettershelf,.access25) button:is(:hover,:focus-visible) .mark23{transform:translateY(-1px) rotate(-6deg)}
+#app :is(.lettershelf,.access25) button:not(.cmd,.ripple17):is(:hover,:focus-visible):after{translate:2px 0}
+#app .index25{text-align:center;margin:16px 0 0}
+#app .count25{padding:10px 0 14px;background:var(--press23),#f5f3e5;border-block:1px solid #c3aa79;color:#60482d;font-size:14px;letter-spacing:.12em}
+#app .index25 .digits{font:20px/1.25 Georgia,serif;letter-spacing:.25em;padding:1px 0 2px .25em;color:#fff5d3;background:linear-gradient(#354a54,#172736 48%,#0c1a25 49%,#27364a);box-shadow:0 0 0 1px #fff9e6,0 0 0 2px #ae9768;margin-top:7px;font-variant-numeric:tabular-nums}
+#app .index25 h3{margin:15px 0 4px}
+#app .index25 button:not(.cmd){padding-left:7%}
+#app .index25 button:before{content:"";width:22px;height:22px;background:#90351d;mask:var(--paper24) center/contain no-repeat}
+#app .index25 button:nth-of-type(2):before{mask-image:var(--sprig24);background:#345c55}
+#app .index25 button:nth-of-type(3):before{mask-image:var(--spark24);background:#62386f}
+
+/* 窗边的值班桌。书写区的横线同时分隔链接，鱼尾留在署名处。 */
+#app .mailgrid .quota{padding:0;line-height:1.53;margin:12px 0 0}
+#app .mailgrid .lettershelf{
+ display:block;position:relative;isolation:isolate;margin:24px 0 14px;padding:17px 9px 0;
+ transform:rotate(-1.2deg);text-align:left;background:var(--press23),linear-gradient(116deg,#fff9e5,#ffefc1);
+ box-shadow:0 1px 1px #532b143b,1px 5px 6px #483d201c;
+ border:1px solid #d2b37176;border-radius:2px 1px 5px 2px
+}
+#app .mailgrid .lettershelf:before{
+ display:block;top:-9px;left:31%;width:38%;height:17px;background:var(--grain24),repeating-linear-gradient(52deg,#8f483848 0 2px,transparent 2px 6px),#ddb77388;
+ transform:rotate(-4deg);opacity:.92;box-shadow:inset 0 -1px #b2864e55;pointer-events:none
+}
+#app .mailgrid .lettershelf p{
+ display:flex;align-items:center;justify-content:center;gap:6px;color:#6e3621;border-bottom:3px double #b38357;
+ padding:0 0 6px;letter-spacing:.1em;font:600 16px/1.55 var(--mincho23);margin:0
+}
+#app .mailgrid .lettershelf p:before,#app .mailgrid .lettershelf p:after{
+ content:"";width:13px;height:13px;background:#a8402b;mask:var(--blossom24) center/contain no-repeat
+}
+#app .mailgrid .lettershelf button:not(.cmd){color:#283c50;padding:4px 1px 5px;min-height:44px}
+#app .mailgrid .lettershelf button:not(.cmd):is(:hover,:focus-visible){color:#84281c}
+#app .mailgrid .lettershelf .mark23{width:26px}
+#app .mailgrid .lettershelf small{
+ display:flex;position:relative;justify-content:flex-start;align-items:end;
+ min-height:48px;margin:0 -9px;padding:12px 10px 6px;
+ color:#733921;font:13px/1.5 var(--mincho23);letter-spacing:.05em
+}
+#app .mailgrid .lettershelf small:before{
+ content:"";position:absolute;inset:0;z-index:-1;background:url(art/leaf23.webp) 76% 45%/cover no-repeat;
+ mix-blend-mode:multiply;mask:linear-gradient(transparent,#000 27%)
+}
+#app .mailgrid .lettershelf small:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff2cfcc,transparent 50%)}
+#app .side17{margin:19px auto 8px;padding:9px 3px 5px;border:none;font-size:14px}
+#app .side17 b{font-size:15px;color:inherit;letter-spacing:.08em;margin:0 0 6px}
+#app .side17 .line25{display:flex;gap:4px;align-items:baseline;justify-content:space-between;padding:5px 2px;margin:0;border:0;line-height:1.5}
+#app .line25 span:first-child{flex:none}
+#app .line25 span:last-child{text-align:right;text-wrap:balance}
+#app .mailgrid .side17{color:#315368;padding:0 8px;text-align:center}
+#app .mailgrid .side17 b{color:#284958}
+#app .mailgrid .side17 .line25{border-bottom:1px dotted #65949399}
+#app .mailgrid .side17 .line25 span:last-child{color:#6e3829;letter-spacing:.04em}
+#app .mailgrid .side17 button{min-height:44px;font-size:14px;color:#234963}
+#app .fishlayout .side17{color:#23514e;padding:0 6px 8px}
+#app .fishlayout .side17:before{content:"";display:block;aspect-ratio:5;background:url(art/noren22.webp) center/cover;box-shadow:0 2px 0 #996b35;margin-bottom:10px}
+#app .fishlayout .side17 small{display:block;margin-top:5px;padding:5px 0;border-top:1px dotted #628b7d;color:#823a1d}
+#app .darkroom .side17{color:#e9c792;text-align:center;border-block:1px solid #82592e;position:relative;padding:12px 0 10px}
+#app .darkroom .side17:before,#app .darkroom .side17:after{content:"";position:absolute;inset:2px 0 auto;height:4px;background:repeating-linear-gradient(90deg,#a78455 0 5px,transparent 5px 10px)}
+#app .darkroom .side17:after{inset:auto 0 2px}
+#app .darkroom .side17 b:before,#app .darkroom .side17 b:after{display:none}
+#app .darkroom .side17 :is(span,strong,small){display:block}
+#app .darkroom .side17 span:first-of-type{font:11px/1.5 Georgia;letter-spacing:.19em}
+#app .darkroom .side17 strong{font:italic 17px/1.8 Georgia;color:#fff0d0}
+#app .darkroom .side17 small{margin:10px auto 2px;color:#ffc395}
+#app .darkroom .side17 small:before{display:inline-block;content:"";width:6px;height:6px;margin:0 6px 2px 0;background:#ea673c;box-shadow:0 0 5px #ff4d23;border-radius:50%}
+#app .skygrid .side17{color:#ffdcad;padding:0 1px 12px;border-bottom:1px dotted #cfbfe487}
+#app .skygrid .side17 b{color:#f6d4e4}
+#app .skygrid .side17 .line25 span:last-child{color:#f1e9fc}
+#app .skygrid .side17:before{content:"";display:block;aspect-ratio:3.3;background:url(art/season2.webp) 87% 0/146% auto no-repeat;mask:linear-gradient(transparent,#000 8% 84%,transparent);margin-bottom:7px}
+@media(min-width:761px) and (max-width:960px){
+ #app .town>.grid>.special25{padding-inline:6px}
+ #app .posting25 time{font-size:12px}
+ body #app .town>.grid>aside .access25 button.cmd{--side24:24px;font-size:14px}
+ #app .access25 button:not(.cmd){font-size:14px;gap:3px}
+ #app .access25 button .mark23{width:22px}
+ #app .posting25 .author25{gap:4px;padding-inline:6px}
+ #app .posting25 .subject25{padding-inline:9px}
+ #app .index25 .digits{font-size:17px}
+}
+@media(min-width:741px) and (max-width:980px){
+ #app .mailgrid .lettershelf button:not(.cmd){font-size:14px;gap:4px}
+ #app .mailgrid .lettershelf .mark23{width:22px}
+ #app .mailgrid .lettershelf p{font-size:15px;gap:3px}
+ #app .mailgrid .lettershelf small{font-size:12px;min-height:41px;padding-left:5px}
+}
+@media(max-width:760px){
+ #app .town>.grid>.special25{display:grid;grid-template-columns:35% minmax(0,1fr);gap:8px 12px;padding:12px;align-items:center}
+ #app .special25 .folio25{grid-area:1/1;margin:0 auto;max-width:158px}
+ #app .special25 .forum25{grid-area:1/2;margin:0}
+ #app .special25 .posting25 .scene25{height:clamp(58px,18vw,122px)}
+ #app .special25 .access25{grid-area:2/1/3/3;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+ body #app .town>.grid>aside .access25 button.cmd{min-height:45px;--side24:24px;margin:0 auto;letter-spacing:.01em}
+ #app .access25 button:not(.cmd){font-size:14px;flex:1 1 auto;width:auto;justify-content:center;padding:4px 1px;gap:3px}
+ #app .access25 button:not(.cmd,.ripple17):after{display:none}
+ #app .access25 button .mark23{width:23px}
+ #app .special25 .caption25{font-size:14px;gap:3px}
+ #app .special25 .caption25 span{font-size:12px}
+ #app .special25 h2{margin:0 0 5px}
+}
+@media(max-width:740px){
+ #app .mailgrid .lettershelf{
+  display:flex;margin:4px -5px 0;transform:none;box-shadow:none;justify-content:space-evenly;
+  padding:0 4px;border:0;border-radius:0;border-block:1px solid #c1a57585
+ }
+ #app .mailgrid .lettershelf :is(p,small),#app .mailgrid .lettershelf:before{display:none}
+ #app .mailgrid .lettershelf button:not(.cmd){
+  flex:1 1 auto;justify-content:center;width:auto;border:0;padding:2px 0;gap:4px;font-size:14px;min-width:0
+ }
+ #app .mailgrid .lettershelf button:not(.cmd,.ripple17):after{display:none}
+ #app .mailgrid .lettershelf .mark23{width:24px}
+ #app .mailgrid .lettershelf button+button:before{content:"";position:absolute;left:0;height:16px;border-left:1px dotted #ae885c}
+}
+@media(max-width:530px){
+ #app .town>.grid>.special25{padding:10px 6px;gap:6px 9px}
+ #app .town>.grid>.special25 .access25{display:grid;grid-template-columns:1fr 1fr;gap:3px 8px}
+ body #app .town>.grid>aside .access25 button.cmd{--side24:21px;font-size:14px;padding-inline:var(--side24);grid-column:1;grid-row:1}
+ #app .access25 button[data-do=artist]{grid-column:2;grid-row:1}
+}
+@media(max-width:365px){
+ #app .special25 .caption25{font-size:13px;gap:1px}
+ #app .special25 .caption25 span{padding:0 2px}
+ #app .special25 h2{font-size:15px}
+ #app .access25 button:not(.cmd){font-size:13px}
+ #app .access25 button .mark23{width:18px}
+ #app .special25 .posting25 .subject25{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ #app :is(.posting25 .scene25,.lettershelf .mark23,.access25 .mark23){transition:none}
+}
+
+body #app .mailgrid aside .lettershelf button[data-do],body #app .mailgrid aside .side17 button[data-do],body #app .town>.grid>.special25 .caption25{min-height:44px}
+@media(min-width:761px) and (max-width:855px){
+ #app .special25 .access25 button:not(.cmd,.ripple17):after{display:none}
+ #app .special25 .access25 button:not(.cmd){padding-inline:1px;letter-spacing:0}
+}
